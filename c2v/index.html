@@ -1,0 +1,2367 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="use-iframe" content="true">
+<meta name="html-box-height-mode" content="auto">
+<meta name="description" content="C2V Skill 制作链路打通。点选 8 个节点，查看原始参考片、6 组视觉拆解、音乐分析、22 个分镜及完整成片。">
+<title>C2V Skill 制作链路打通</title>
+<link rel="icon" href="data:,">
+<style>
+html,body {margin:0; padding:0; background:#fafafa}
+#crt-os-root { color:#111;position:relative;  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Helvetica, sans-serif;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricprecision;}
+#frame {position:relative;overflow:hidden;width:100%;max-width:1348px;margin:auto}
+main {width:1280px;position:absolute;left:0;top:0;transform-origin:top left;user-select:text;--crt-vw:1440px;--crt-vh:862px}
+.crt-lightbox-host {position:fixed;inset:0;z-index:100;pointer-events:none}
+.crt-lightbox-host > * {pointer-events:auto}
+:root {
+  --jr-cursor-default: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNiIgaGVpZ2h0PSIyOCIgdmlld0JveD0iMCAwIDI2IDI4IiBmaWxsPSJub25lIj4KPGcgZmlsdGVyPSJ1cmwoI2ZpbHRlcjBfZF8xODY2XzMxMjU2KSI+PHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBjbGlwLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yMC41OTg1IDEyLjcxMTdDMjAuODM1MiAxMi42NjI4IDIwLjg4MjkgMTIuMzQ1NiAyMC42NzEyIDEyLjIyOTJMNS41ODgyNiAzLjkzNjgxQzUuMzg3OTUgMy44MjY2OCA1LjE1MzIzIDQuMDEwMDYgNS4yMTE2MyA0LjIzMTA3TDkuNjEwNTUgMjAuODc4N0M5LjY3MjA4IDIxLjExMTUgOS45ODk4MSAyMS4xNDI4IDEwLjA5NTUgMjAuOTI2NEwxMi44MTk5IDE1LjM0OThDMTMuMTczMyAxNC42MjY2IDEzLjg0MTYgMTQuMTA3OCAxNC42Mjk5IDEzLjk0NDlMMjAuNTk4NSAxMi43MTE3WiIgZmlsbD0id2hpdGUiPjwvcGF0aD48cGF0aCBkPSJNNC41ODMwMSA0LjM5NzQ2QzQuMzkxNDIgMy42NzIzOSA1LjEwMTQ0IDMuMDYyNjUgNS43Njg1NSAzLjMwNjY0TDUuOTAxMzcgMy4zNjcxOUwyMC45ODQ0IDExLjY1OTJDMjEuNzI1NSAxMi4wNjY2IDIxLjU1ODUgMTMuMTc3MyAyMC43MzA1IDEzLjM0ODZMMTQuNzYxNyAxNC41ODExQzE0LjE3MDcgMTQuNzAzMiAxMy42Njk0IDE1LjA5MjYgMTMuNDA0MyAxNS42MzQ4TDEwLjY3OTcgMjEuMjExOUMxMC4zMDk2IDIxLjk2OTEgOS4xOTc5NCAyMS44NTk3IDguOTgyNDIgMjEuMDQ0OUw0LjU4MzAxIDQuMzk3NDZaIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utb3BhY2l0eT0iMC44IiBzdHJva2Utd2lkdGg9IjEuMyI+PC9wYXRoPjwvZz4KPGRlZnM+PGZpbHRlciBpZD0iZmlsdGVyMF9kXzE4NjZfMzEyNTYiIHg9IjAuMDAwMzkwNTMiIHk9Ii0wLjAwMDM5MDY0OSIgd2lkdGg9IjI2LjAwNjEiIGhlaWdodD0iMjcuNTczNCIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ij48L2ZlRmxvb2Q+PGZlQ29sb3JNYXRyaXggaW49IlNvdXJjZUFscGhhIiB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMTI3IDAiIHJlc3VsdD0iaGFyZEFscGhhIj48L2ZlQ29sb3JNYXRyaXg+PGZlT2Zmc2V0IGR5PSIxLjMiPjwvZmVPZmZzZXQ+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMS45NSI+PC9mZUdhdXNzaWFuQmx1cj48ZmVDb2xvck1hdHJpeCB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC4yIDAiPjwvZmVDb2xvck1hdHJpeD48ZmVCbGVuZCBtb2RlPSJub3JtYWwiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9ImVmZmVjdDFfZHJvcFNoYWRvd18xODY2XzMxMjU2Ij48L2ZlQmxlbmQ+PGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJlZmZlY3QxX2Ryb3BTaGFkb3dfMTg2Nl8zMTI1NiIgcmVzdWx0PSJzaGFwZSI+PC9mZUJsZW5kPjwvZmlsdGVyPjwvZGVmcz4KPC9zdmc+Cg==") 4 3, auto;
+  --jr-cursor-pointer: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyOSIgaGVpZ2h0PSIzMyIgdmlld0JveD0iMCAwIDI5IDMzIiBmaWxsPSJub25lIj4KPGcgZmlsdGVyPSJ1cmwoI2ZpbHRlcjBfZF8xODY2XzMxMjU3KSI+PG1hc2sgaWQ9InBhdGgtMS1vdXRzaWRlLTFfMTg2Nl8zMTI1NyIgbWFza1VuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeD0iMy4yMDAyIiB5PSIxLjkwMDM5IiB3aWR0aD0iMjIiIGhlaWdodD0iMjYiIGZpbGw9ImJsYWNrIj48cmVjdCBmaWxsPSJ3aGl0ZSIgeD0iMy4yMDAyIiB5PSIxLjkwMDM5IiB3aWR0aD0iMjIiIGhlaWdodD0iMjYiPjwvcmVjdD48cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTEwLjE4NjQgMTYuOTAwNEw5LjAzMzgxIDE1LjEzOTNDOC4yNDY4MSAxMy45MzY4IDYuNTcwNDQgMTMuNDk4MSA1LjI4ODE3IDE0LjE1NzNMNS41ODY5NSAxNC4wMDM3QzUuMjY4NzMgMTQuMTY3MyA1LjExNjE0IDE0LjU3NTIgNS4yNDcxNiAxNC45MTQyTDYuODQyNjIgMTkuMDQyQzcuMDk1NTQgMTkuNjk2NCA3Ljc0MTUxIDIwLjYyMTkgOC4yNzY3OSAyMS4wODY4QzguMjc2NzkgMjEuMDg2OCAxMS40ODY0IDIzLjc0MzQgMTEuNDg2NCAyNC43Mzk0VjI2LjAwMDRIMTYuNjg2NEwxNy45ODY0IDIzLjQwMDRMMTkuMjg2NCAyNi4wMDA0SDIwLjU4NjRWMjQuNzM5NEMyMC41ODY0IDIzLjc0MzQgMjIuNTQ3OSAyMC42MDYzIDIyLjU0NzkgMjAuNjA2M0MyMi45MDkgMTkuOTk2NSAyMy4yMDk5IDE4LjkyMjIgMjMuMjA5OSAxOC4yMDlWMTIuOTYzN0MyMy4xODY0IDExLjgwMjQgMjIuMTk5MyAxMC44NjEzIDIwLjk4MTIgMTAuODYxM0MyMC4zNzE5IDEwLjg2MTMgMTkuODc4MyAxMS4zMzE5IDE5Ljg3ODMgMTEuOTEyOFYxMi4zMzI5QzE5Ljg3ODMgMTEuMTcxNiAxOC44OTEyIDEwLjIzMDUgMTcuNjczMSAxMC4yMzA1QzE3LjA2MzggMTAuMjMwNSAxNi41NzAyIDEwLjcwMTEgMTYuNTcwMiAxMS4yODJWMTEuNzAyMUMxNi41NzAyIDEwLjU0MDggMTUuNTgzMSA5LjU5OTcgMTQuMzY1MSA5LjU5OTdDMTMuNzU1NyA5LjU5OTcgMTMuMjYyMSAxMC4wNzAzIDEzLjI2MjEgMTAuNjUxMlYxMS4wNzEzQzEzLjI2MjEgMTAuODg0NyAxMy4yNDIyIDEwLjczNjQgMTMuMjAzNyAxMC42MTg4TDEyLjg2NzIgNS4yMDE5N0MxMi44MjE4IDQuNDY5NDggMTIuMjA0NCAzLjkwMDM5IDExLjQ4NjQgMy45MDAzOUMxMC43NjM0IDMuOTAwMzkgMTAuMTg2NCA0LjQ4MjMxIDEwLjE4NjQgNS4yMDAxNFYxMC40MDA0VjE2LjkwMDRaTTE5LjMwOTggMTUuNjAwNEwyMC42MDk4IDE1LjYwMDRWMjAuODAwNEgxOS4zMDk4VjE1LjYwMDRWMTUuNjAwNFpNMTYuNzA5OCAxNS42MDA0TDE4LjAwOTggMTUuNjAwNFYyMC44MDA0SDE2LjcwOThWMTUuNjAwNFYxNS42MDA0Wk0xNC4xMDk4IDE1LjYwMDRMMTUuNDA5OCAxNS42MDA0VjIwLjgwMDRIMTQuMTA5OFYxNS42MDA0VjE1LjYwMDRaIj48L3BhdGg+PC9tYXNrPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMTAuMTg2NCAxNi45MDA0TDkuMDMzODEgMTUuMTM5M0M4LjI0NjgxIDEzLjkzNjggNi41NzA0NCAxMy40OTgxIDUuMjg4MTcgMTQuMTU3M0w1LjU4Njk1IDE0LjAwMzdDNS4yNjg3MyAxNC4xNjczIDUuMTE2MTQgMTQuNTc1MiA1LjI0NzE2IDE0LjkxNDJMNi44NDI2MiAxOS4wNDJDNy4wOTU1NCAxOS42OTY0IDcuNzQxNTEgMjAuNjIxOSA4LjI3Njc5IDIxLjA4NjhDOC4yNzY3OSAyMS4wODY4IDExLjQ4NjQgMjMuNzQzNCAxMS40ODY0IDI0LjczOTRWMjYuMDAwNEgxNi42ODY0TDE3Ljk4NjQgMjMuNDAwNEwxOS4yODY0IDI2LjAwMDRIMjAuNTg2NFYyNC43Mzk0QzIwLjU4NjQgMjMuNzQzNCAyMi41NDc5IDIwLjYwNjMgMjIuNTQ3OSAyMC42MDYzQzIyLjkwOSAxOS45OTY1IDIzLjIwOTkgMTguOTIyMiAyMy4yMDk5IDE4LjIwOVYxMi45NjM3QzIzLjE4NjQgMTEuODAyNCAyMi4xOTkzIDEwLjg2MTMgMjAuOTgxMiAxMC44NjEzQzIwLjM3MTkgMTAuODYxMyAxOS44NzgzIDExLjMzMTkgMTkuODc4MyAxMS45MTI4VjEyLjMzMjlDMTkuODc4MyAxMS4xNzE2IDE4Ljg5MTIgMTAuMjMwNSAxNy42NzMxIDEwLjIzMDVDMTcuMDYzOCAxMC4yMzA1IDE2LjU3MDIgMTAuNzAxMSAxNi41NzAyIDExLjI4MlYxMS43MDIxQzE2LjU3MDIgMTAuNTQwOCAxNS41ODMxIDkuNTk5NyAxNC4zNjUxIDkuNTk5N0MxMy43NTU3IDkuNTk5NyAxMy4yNjIxIDEwLjA3MDMgMTMuMjYyMSAxMC42NTEyVjExLjA3MTNDMTMuMjYyMSAxMC44ODQ3IDEzLjI0MjIgMTAuNzM2NCAxMy4yMDM3IDEwLjYxODhMMTIuODY3MiA1LjIwMTk3QzEyLjgyMTggNC40Njk0OCAxMi4yMDQ0IDMuOTAwMzkgMTEuNDg2NCAzLjkwMDM5QzEwLjc2MzQgMy45MDAzOSAxMC4xODY0IDQuNDgyMzEgMTAuMTg2NCA1LjIwMDE0VjEwLjQwMDRWMTYuOTAwNFpNMTkuMzA5OCAxNS42MDA0TDIwLjYwOTggMTUuNjAwNFYyMC44MDA0SDE5LjMwOThWMTUuNjAwNFYxNS42MDA0Wk0xNi43MDk4IDE1LjYwMDRMMTguMDA5OCAxNS42MDA0VjIwLjgwMDRIMTYuNzA5OFYxNS42MDA0VjE1LjYwMDRaTTE0LjEwOTggMTUuNjAwNEwxNS40MDk4IDE1LjYwMDRWMjAuODAwNEgxNC4xMDk4VjE1LjYwMDRWMTUuNjAwNFoiIGZpbGw9IndoaXRlIj48L3BhdGg+PHBhdGggZD0iTTEwLjE4NjQgMTYuOTAwNEw5LjA5ODY3IDE3LjYxMjNMMTEuNDg2NCAyMS4yNjA2VjE2LjkwMDRIMTAuMTg2NFpNOS4wMzM4MSAxNS4xMzkzTDEwLjEyMTYgMTQuNDI3NFYxNC40Mjc0TDkuMDMzODEgMTUuMTM5M1pNNS4yNDcxNiAxNC45MTQyTDQuMDM0NTggMTUuMzgyOVYxNS4zODI5TDUuMjQ3MTYgMTQuOTE0MlpNNi44NDI2MiAxOS4wNDJMOC4wNTUxOSAxOC41NzM0VjE4LjU3MzRMNi44NDI2MiAxOS4wNDJaTTguMjc2NzkgMjEuMDg2OEw3LjQyNDM0IDIyLjA2ODNMNy40MzU5OSAyMi4wNzg0TDcuNDQ3ODkgMjIuMDg4M0w4LjI3Njc5IDIxLjA4NjhaTTExLjQ4NjQgMjYuMDAwNEgxMC4xODY0VjI3LjMwMDRIMTEuNDg2NFYyNi4wMDA0Wk0xNi42ODY0IDI2LjAwMDRWMjcuMzAwNEgxNy40ODk5TDE3Ljg0OTIgMjYuNTgxOEwxNi42ODY0IDI2LjAwMDRaTTE3Ljk4NjQgMjMuNDAwNEwxOS4xNDkyIDIyLjgxOUwxNy45ODY0IDIwLjQ5MzVMMTYuODIzNyAyMi44MTlMMTcuOTg2NCAyMy40MDA0Wk0xOS4yODY0IDI2LjAwMDRMMTguMTIzNyAyNi41ODE4TDE4LjQ4MyAyNy4zMDA0SDE5LjI4NjRWMjYuMDAwNFpNMjAuNTg2NCAyNi4wMDA0VjI3LjMwMDRIMjEuODg2NFYyNi4wMDA0SDIwLjU4NjRaTTIyLjU0NzkgMjAuNjA2M0wyMy42NTAyIDIxLjI5NTVMMjMuNjU4NSAyMS4yODIxTDIzLjY2NjUgMjEuMjY4NkwyMi41NDc5IDIwLjYwNjNaTTIzLjIwOTkgMTIuOTYzN0gyNC41MDk5VjEyLjk1MDZMMjQuNTA5NyAxMi45Mzc0TDIzLjIwOTkgMTIuOTYzN1pNMTMuMjAzNyAxMC42MTg4TDExLjkwNjIgMTAuNjk5NEwxMS45MTY1IDEwLjg2NTVMMTEuOTY4MyAxMS4wMjM3TDEzLjIwMzcgMTAuNjE4OFpNMTIuODY3MiA1LjIwMTk3TDExLjU2OTcgNS4yODI1NUwxMi44NjcyIDUuMjAxOTdaTTEwLjE4NjQgNS4yMDAxNEg4Ljg4NjQxSDEwLjE4NjRaTTIwLjYwOTggMTUuNjAwNEgyMS45MDk4VjE0LjMwMDRIMjAuNjA5OFYxNS42MDA0Wk0yMC42MDk4IDIwLjgwMDRWMjIuMTAwNEgyMS45MDk4VjIwLjgwMDRIMjAuNjA5OFpNMTkuMzA5OCAyMC44MDA0SDE4LjAwOThWMjIuMTAwNEgxOS4zMDk4VjIwLjgwMDRaTTE5LjMwOTggMTUuNjAwNE0xOC4wMDk4IDE1LjYwMDRIMTkuMzA5OFYxNC4zMDA0SDE4LjAwOThWMTUuNjAwNFpNMTguMDA5OCAyMC44MDA0VjIyLjEwMDRIMTkuMzA5OFYyMC44MDA0SDE4LjAwOThaTTE2LjcwOTggMjAuODAwNEgxNS40MDk4VjIyLjEwMDRIMTYuNzA5OFYyMC44MDA0Wk0xNi43MDk4IDE1LjYwMDRNMTUuNDA5OCAxNS42MDA0SDE2LjcwOThWMTQuMzAwNEgxNS40MDk4VjE1LjYwMDRaTTE1LjQwOTggMjAuODAwNFYyMi4xMDA0SDE2LjcwOThWMjAuODAwNEgxNS40MDk4Wk0xNC4xMDk4IDIwLjgwMDRIMTIuODA5OFYyMi4xMDA0SDE0LjEwOThWMjAuODAwNFpNMTQuMTA5OCAxNS42MDA0TTEwLjE4NjQgMTYuOTAwNEwxMS4yNzQyIDE2LjE4ODVMMTAuMTIxNiAxNC40Mjc0TDkuMDMzODEgMTUuMTM5M0w3Ljk0NjA3IDE1Ljg1MTJMOS4wOTg2NyAxNy42MTIzTDEwLjE4NjQgMTYuOTAwNFpNOS4wMzM4MSAxNS4xMzkzTDEwLjEyMTYgMTQuNDI3NEM4Ljk2NzY4IDEyLjY2NDQgNi41NjM3OSAxMi4wMzk4IDQuNjkzNzkgMTMuMDAxMkw1LjI4ODE3IDE0LjE1NzNMNS44ODI1NSAxNS4zMTM1QzYuNTc3MDkgMTQuOTU2NCA3LjUyNTk0IDE1LjIwOTMgNy45NDYwNyAxNS44NTEyTDkuMDMzODEgMTUuMTM5M1pNNS4yODgxNyAxNC4xNTczTDUuODgyNTUgMTUuMzEzNUw2LjE4MTMzIDE1LjE1OTlMNS41ODY5NSAxNC4wMDM3TDQuOTkyNTcgMTIuODQ3Nkw0LjY5Mzc5IDEzLjAwMTJMNS4yODgxNyAxNC4xNTczWk01LjU4Njk1IDE0LjAwMzdMNC45OTI1NyAxMi44NDc2QzQuMDcwNTggMTMuMzIxNiAzLjY2OTA3IDE0LjQzNzIgNC4wMzQ1OCAxNS4zODI5TDUuMjQ3MTYgMTQuOTE0Mkw2LjQ1OTc0IDE0LjQ0NTVDNi41MTg5OSAxNC41OTg4IDYuNTA2MDcgMTQuNzQxOSA2LjQ2NjQyIDE0Ljg0OEM2LjQyNjg4IDE0Ljk1MzkgNi4zMzk2MSAxNS4wNzg1IDYuMTgxMzMgMTUuMTU5OUw1LjU4Njk1IDE0LjAwMzdaTTUuMjQ3MTYgMTQuOTE0Mkw0LjAzNDU4IDE1LjM4MjlMNS42MzAwNCAxOS41MTA3TDYuODQyNjIgMTkuMDQyTDguMDU1MTkgMTguNTczNEw2LjQ1OTc0IDE0LjQ0NTVMNS4yNDcxNiAxNC45MTQyWk02Ljg0MjYyIDE5LjA0Mkw1LjYzMDA0IDE5LjUxMDdDNS45NTg1NiAyMC4zNjA3IDYuNzI3MjYgMjEuNDYyOSA3LjQyNDM0IDIyLjA2ODNMOC4yNzY3OSAyMS4wODY4TDkuMTI5MjUgMjAuMTA1M0M4Ljc1NTc2IDE5Ljc4MDkgOC4yMzI1MiAxOS4wMzIxIDguMDU1MTkgMTguNTczNEw2Ljg0MjYyIDE5LjA0MlpNOC4yNzY3OSAyMS4wODY4QzcuNDQ3ODkgMjIuMDg4MyA3LjQ0NzgxIDIyLjA4ODIgNy40NDc3NCAyMi4wODgxQzcuNDQ3NzQgMjIuMDg4MSA3LjQ0NzY4IDIyLjA4ODEgNy40NDc2NyAyMi4wODgxQzcuNDQ3NjUgMjIuMDg4MSA3LjQ0NzY3IDIyLjA4ODEgNy40NDc3NCAyMi4wODgxQzcuNDQ3ODkgMjIuMDg4MyA3LjQ0ODIzIDIyLjA4ODUgNy40NDg3NSAyMi4wODlDNy40NDk4IDIyLjA4OTggNy40NTE2IDIyLjA5MTMgNy40NTQxMyAyMi4wOTM1QzcuNDU5MTkgMjIuMDk3NyA3LjQ2NzE1IDIyLjEwNDMgNy40Nzc4MyAyMi4xMTMzQzcuNDk5MTkgMjIuMTMxMiA3LjUzMTM4IDIyLjE1ODIgNy41NzI4NCAyMi4xOTM1QzcuNjU1ODIgMjIuMjY0IDcuNzc1NTkgMjIuMzY2OCA3LjkxOTggMjIuNDkzN0M4LjIwOTU0IDIyLjc0ODUgOC41OTE3NSAyMy4wOTQ3IDguOTcwMzQgMjMuNDY2OEM5LjM1NDY4IDIzLjg0NDUgOS43MDgxNiAyNC4yMjI2IDkuOTU2NTEgMjQuNTQzN0MxMC4wODEzIDI0LjcwNTIgMTAuMTU3MSAyNC44MjM2IDEwLjE5NjMgMjQuODk4NUMxMC4yNDkgMjQuOTk5NCAxMC4xODY0IDI0LjkyNjcgMTAuMTg2NCAyNC43Mzk0SDExLjQ4NjRIMTIuNzg2NEMxMi43ODY0IDI0LjMwMzEgMTIuNjIzNSAyMy45Mjk1IDEyLjUwMDcgMjMuNjk0NUMxMi4zNjQzIDIzLjQzMzUgMTIuMTg5NCAyMy4xODEgMTIuMDEzMyAyMi45NTMzQzExLjY1OTkgMjIuNDk2MiAxMS4yMTA5IDIyLjAyMzQgMTAuNzkyOSAyMS42MTI1QzEwLjM2OSAyMS4xOTU5IDkuOTQ4ODYgMjAuODE1NyA5LjYzNjc5IDIwLjU0MTNDOS40ODAxIDIwLjQwMzUgOS4zNDkxMSAyMC4yOTEgOS4yNTY1NyAyMC4yMTIzQzkuMjEwMjcgMjAuMTczIDkuMTczNSAyMC4xNDIgOS4xNDc4NCAyMC4xMjA1QzkuMTM1MDEgMjAuMTA5OCA5LjEyNDk2IDIwLjEwMTQgOS4xMTc4NyAyMC4wOTU1QzkuMTE0MzIgMjAuMDkyNSA5LjExMTUyIDIwLjA5MDIgOS4xMDk0OCAyMC4wODg1QzkuMTA4NDcgMjAuMDg3NiA5LjEwNzY0IDIwLjA4NyA5LjEwNzAxIDIwLjA4NjRDOS4xMDY2OSAyMC4wODYyIDkuMTA2NDIgMjAuMDg1OSA5LjEwNjIgMjAuMDg1OEM5LjEwNjEgMjAuMDg1NyA5LjEwNTk3IDIwLjA4NTYgOS4xMDU5MSAyMC4wODU1QzkuMTA1OCAyMC4wODU0IDkuMTA1NyAyMC4wODUzIDguMjc2NzkgMjEuMDg2OFpNMTEuNDg2NCAyNC43Mzk0SDEwLjE4NjRWMjYuMDAwNEgxMS40ODY0SDEyLjc4NjRWMjQuNzM5NEgxMS40ODY0Wk0xMS40ODY0IDI2LjAwMDRWMjcuMzAwNEgxNi42ODY0VjI2LjAwMDRWMjQuNzAwNEgxMS40ODY0VjI2LjAwMDRaTTE2LjY4NjQgMjYuMDAwNEwxNy44NDkyIDI2LjU4MThMMTkuMTQ5MiAyMy45ODE4TDE3Ljk4NjQgMjMuNDAwNEwxNi44MjM3IDIyLjgxOUwxNS41MjM3IDI1LjQxOUwxNi42ODY0IDI2LjAwMDRaTTE3Ljk4NjQgMjMuNDAwNEwxNi44MjM3IDIzLjk4MThMMTguMTIzNyAyNi41ODE4TDE5LjI4NjQgMjYuMDAwNEwyMC40NDkyIDI1LjQxOUwxOS4xNDkyIDIyLjgxOUwxNy45ODY0IDIzLjQwMDRaTTE5LjI4NjQgMjYuMDAwNFYyNy4zMDA0SDIwLjU4NjRWMjYuMDAwNFYyNC43MDA0SDE5LjI4NjRWMjYuMDAwNFpNMjAuNTg2NCAyNi4wMDA0SDIxLjg4NjRWMjQuNzM5NEgyMC41ODY0SDE5LjI4NjRWMjYuMDAwNEgyMC41ODY0Wk0yMC41ODY0IDI0LjczOTRIMjEuODg2NEMyMS44ODY0IDI0Ljc4NiAyMS45MDA2IDI0LjYyNzUgMjIuMDkgMjQuMTgwNEMyMi4yNTExIDIzLjc5OTkgMjIuNDc0OCAyMy4zNTQ4IDIyLjcxMTIgMjIuOTE2N0MyMi45NDU0IDIyLjQ4MjcgMjMuMTgxMSAyMi4wNzU2IDIzLjM1OTIgMjEuNzc1OEMyMy40NDc5IDIxLjYyNjQgMjMuNTIxNiAyMS41MDQ3IDIzLjU3MjggMjEuNDIxMUMyMy41OTgzIDIxLjM3OTMgMjMuNjE4MiAyMS4zNDcxIDIzLjYzMTQgMjEuMzI1N0MyMy42MzggMjEuMzE1IDIzLjY0MyAyMS4zMDcxIDIzLjY0NjEgMjEuMzAyQzIzLjY0NzcgMjEuMjk5NCAyMy42NDg5IDIxLjI5NzYgMjMuNjQ5NSAyMS4yOTY1QzIzLjY0OTkgMjEuMjk2IDIzLjY1MDEgMjEuMjk1NiAyMy42NTAyIDIxLjI5NTRDMjMuNjUwMyAyMS4yOTUzIDIzLjY1MDMgMjEuMjk1MyAyMy42NTAzIDIxLjI5NTNDMjMuNjUwMyAyMS4yOTUzIDIzLjY1MDMgMjEuMjk1MyAyMy42NTAyIDIxLjI5NTNDMjMuNjUwMiAyMS4yOTU0IDIzLjY1MDIgMjEuMjk1NSAyMi41NDc5IDIwLjYwNjNDMjEuNDQ1NiAxOS45MTcxIDIxLjQ0NTYgMTkuOTE3MiAyMS40NDU1IDE5LjkxNzNDMjEuNDQ1NSAxOS45MTczIDIxLjQ0NTQgMTkuOTE3NCAyMS40NDUzIDE5LjkxNzVDMjEuNDQ1MiAxOS45MTc3IDIxLjQ0NTEgMTkuOTE4IDIxLjQ0NDkgMTkuOTE4M0MyMS40NDQ1IDE5LjkxODkgMjEuNDQ0IDE5LjkxOTYgMjEuNDQzNCAxOS45MjA2QzIxLjQ0MjIgMTkuOTIyNSAyMS40NDA1IDE5LjkyNTIgMjEuNDM4NCAxOS45Mjg2QzIxLjQzNDIgMTkuOTM1NSAyMS40MjgxIDE5Ljk0NTIgMjEuNDIwNCAxOS45NTc4QzIxLjQwNDkgMTkuOTgyOCAyMS4zODI2IDIwLjAxOSAyMS4zNTQ1IDIwLjA2NDlDMjEuMjk4MyAyMC4xNTY3IDIxLjIxODggMjAuMjg4IDIxLjEyMzYgMjAuNDQ4MkMyMC45MzM5IDIwLjc2NzcgMjAuNjc5MyAyMS4yMDcyIDIwLjQyMzEgMjEuNjgyQzIwLjE2OTEgMjIuMTUyNyAxOS45MDI1IDIyLjY3ODYgMTkuNjk1OCAyMy4xNjY0QzE5LjUxNzQgMjMuNTg3NyAxOS4yODY0IDI0LjE5NDkgMTkuMjg2NCAyNC43Mzk0SDIwLjU4NjRaTTIyLjU0NzkgMjAuNjA2M0wyMy42NjY1IDIxLjI2ODZDMjMuOTIzNiAyMC44MzQ0IDI0LjEyNzMgMjAuMjk3NSAyNC4yNjcgMTkuNzkzOUMyNC40MDY1IDE5LjI5MTEgMjQuNTA5OSAxOC43MjE1IDI0LjUwOTkgMTguMjA5SDIzLjIwOTlIMjEuOTA5OUMyMS45MDk5IDE4LjQwOTcgMjEuODYyOSAxOC43MzM4IDIxLjc2MTYgMTkuMDk4OUMyMS42NjA2IDE5LjQ2MzIgMjEuNTMzMiAxOS43Njg0IDIxLjQyOTMgMTkuOTQzOUwyMi41NDc5IDIwLjYwNjNaTTIzLjIwOTkgMTguMjA5SDI0LjUwOTlWMTIuOTYzN0gyMy4yMDk5SDIxLjkwOTlWMTguMjA5SDIzLjIwOTlaTTIzLjIwOTkgMTIuOTYzN0wyNC41MDk3IDEyLjkzNzRDMjQuNDcxIDExLjAyNjcgMjIuODY0NCA5LjU2MTI5IDIwLjk4MTIgOS41NjEyOVYxMC44NjEzVjEyLjE2MTNDMjEuNTM0MSAxMi4xNjEzIDIxLjkwMTggMTIuNTc4MSAyMS45MTAyIDEyLjk5MDFMMjMuMjA5OSAxMi45NjM3Wk0yMC45ODEyIDEwLjg2MTNWOS41NjEyOUMxOS43MTMxIDkuNTYxMjkgMTguNTc4MyAxMC41NTYxIDE4LjU3ODMgMTEuOTEyOEgxOS44NzgzSDIxLjE3ODNDMjEuMTc4MyAxMi4wMDE2IDIxLjEzODQgMTIuMDcxOSAyMS4wOTgzIDEyLjExMDFDMjEuMDU5NCAxMi4xNDcyIDIxLjAxNTEgMTIuMTYxMyAyMC45ODEyIDEyLjE2MTNWMTAuODYxM1pNMTkuODc4MyAxMS45MTI4SDE4LjU3ODNWMTIuMzMyOUgxOS44NzgzSDIxLjE3ODNWMTEuOTEyOEgxOS44NzgzWk0xOS44NzgzIDEyLjMzMjlIMjEuMTc4M0MyMS4xNzgzIDEwLjM5NTkgMTkuNTUgOC45MzA1IDE3LjY3MzEgOC45MzA1VjEwLjIzMDVWMTEuNTMwNUMxOC4yMzI0IDExLjUzMDUgMTguNTc4MyAxMS45NDc0IDE4LjU3ODMgMTIuMzMyOUgxOS44NzgzWk0xNy42NzMxIDEwLjIzMDVWOC45MzA1QzE2LjQwNSA4LjkzMDUgMTUuMjcwMiA5LjkyNTM1IDE1LjI3MDIgMTEuMjgySDE2LjU3MDJIMTcuODcwMkMxNy44NzAyIDExLjM3MDggMTcuODMwMyAxMS40NDExIDE3Ljc5MDIgMTEuNDc5M0MxNy43NTEzIDExLjUxNjQgMTcuNzA3IDExLjUzMDUgMTcuNjczMSAxMS41MzA1VjEwLjIzMDVaTTE2LjU3MDIgMTEuMjgySDE1LjI3MDJWMTEuNzAyMUgxNi41NzAySDE3Ljg3MDJWMTEuMjgySDE2LjU3MDJaTTE2LjU3MDIgMTEuNzAyMUgxNy44NzAyQzE3Ljg3MDIgOS43NjUxMyAxNi4yNDE5IDguMjk5NyAxNC4zNjUxIDguMjk5N1Y5LjU5OTdWMTAuODk5N0MxNC45MjQzIDEwLjg5OTcgMTUuMjcwMiAxMS4zMTY2IDE1LjI3MDIgMTEuNzAyMUgxNi41NzAyWk0xNC4zNjUxIDkuNTk5N1Y4LjI5OTdDMTMuMDk2OSA4LjI5OTcgMTEuOTYyMSA5LjI5NDU2IDExLjk2MjEgMTAuNjUxMkgxMy4yNjIxSDE0LjU2MjFDMTQuNTYyMSAxMC43NCAxNC41MjIyIDEwLjgxMDMgMTQuNDgyMiAxMC44NDg1QzE0LjQ0MzIgMTAuODg1NiAxNC4zOTg5IDEwLjg5OTcgMTQuMzY1MSAxMC44OTk3VjkuNTk5N1pNMTMuMjYyMSAxMC42NTEySDExLjk2MjFWMTEuMDcxM0gxMy4yNjIxSDE0LjU2MjFWMTAuNjUxMkgxMy4yNjIxWk0xMy4yNjIxIDExLjA3MTNIMTQuNTYyMUMxNC41NjIxIDEwLjgwMTggMTQuNTM0NiAxMC41MDU1IDE0LjQzOSAxMC4yMTM4TDEzLjIwMzcgMTAuNjE4OEwxMS45NjgzIDExLjAyMzdDMTEuOTU4MSAxMC45OTI2IDExLjk1NzEgMTAuOTc4MSAxMS45NTgzIDEwLjk4NzRDMTEuOTU5NSAxMC45OTY4IDExLjk2MjEgMTEuMDIzMiAxMS45NjIxIDExLjA3MTNIMTMuMjYyMVpNMTMuMjAzNyAxMC42MTg4TDE0LjUwMTIgMTAuNTM4MkwxNC4xNjQ3IDUuMTIxMzlMMTIuODY3MiA1LjIwMTk3TDExLjU2OTcgNS4yODI1NUwxMS45MDYyIDEwLjY5OTRMMTMuMjAzNyAxMC42MTg4Wk0xMi44NjcyIDUuMjAxOTdMMTQuMTY0NyA1LjEyMTM5QzE0LjA3NjQgMy42OTg5NCAxMi44ODY0IDIuNjAwMzkgMTEuNDg2NCAyLjYwMDM5VjMuOTAwMzlWNS4yMDAzOUMxMS40OTc5IDUuMjAwMzkgMTEuNTE4NSA1LjIwNDg5IDExLjU0MDYgNS4yMjU1MkMxMS41NjE0IDUuMjQ1MDggMTEuNTY4NyA1LjI2NTA4IDExLjU2OTcgNS4yODI1NUwxMi44NjcyIDUuMjAxOTdaTTExLjQ4NjQgMy45MDAzOVYyLjYwMDM5QzEwLjA0MjQgMi42MDAzOSA4Ljg4NjQxIDMuNzY3MzcgOC44ODY0MSA1LjIwMDE0SDEwLjE4NjRMMTEuNDg2NCA1LjIwMDE0VjUuMjAwMzlWMy45MDAzOVpNMTAuMTg2NCA1LjIwMDE0SDguODg2NDFWMTAuNDAwNEgxMC4xODY0SDExLjQ4NjRWNS4yMDAxNEgxMC4xODY0Wk0xMC4xODY0IDEwLjQwMDRIOC44ODY0MVYxNi45MDA0SDEwLjE4NjRIMTEuNDg2NFYxMC40MDA0SDEwLjE4NjRaTTE5LjMwOTggMTUuNjAwNFYxNi45MDA0SDIwLjYwOThWMTUuNjAwNFYxNC4zMDA0SDE5LjMwOThWMTUuNjAwNFpNMjAuNjA5OCAxNS42MDA0SDE5LjMwOThWMjAuODAwNEgyMC42MDk4SDIxLjkwOThWMTUuNjAwNEgyMC42MDk4Wk0yMC42MDk4IDIwLjgwMDRWMTkuNTAwNEgxOS4zMDk4VjIwLjgwMDRWMjIuMTAwNEgyMC42MDk4VjIwLjgwMDRaTTE5LjMwOTggMjAuODAwNEgyMC42MDk4VjE1LjYwMDRIMTkuMzA5OEgxOC4wMDk4VjIwLjgwMDRIMTkuMzA5OFpNMTkuMzA5OCAxNS42MDA0TTE2LjcwOTggMTUuNjAwNFYxNi45MDA0SDE4LjAwOThWMTUuNjAwNFYxNC4zMDA0SDE2LjcwOThWMTUuNjAwNFpNMTguMDA5OCAxNS42MDA0SDE2LjcwOThWMjAuODAwNEgxOC4wMDk4SDE5LjMwOThWMTUuNjAwNEgxOC4wMDk4Wk0xOC4wMDk4IDIwLjgwMDRWMTkuNTAwNEgxNi43MDk4VjIwLjgwMDRWMjIuMTAwNEgxOC4wMDk4VjIwLjgwMDRaTTE2LjcwOTggMjAuODAwNEgxOC4wMDk4VjE1LjYwMDRIMTYuNzA5OEgxNS40MDk4VjIwLjgwMDRIMTYuNzA5OFpNMTYuNzA5OCAxNS42MDA0TTE0LjEwOTggMTUuNjAwNFYxNi45MDA0SDE1LjQwOThWMTUuNjAwNFYxNC4zMDA0SDE0LjEwOThWMTUuNjAwNFpNMTUuNDA5OCAxNS42MDA0SDE0LjEwOThWMjAuODAwNEgxNS40MDk4SDE2LjcwOThWMTUuNjAwNEgxNS40MDk4Wk0xNS40MDk4IDIwLjgwMDRWMTkuNTAwNEgxNC4xMDk4VjIwLjgwMDRWMjIuMTAwNEgxNS40MDk4VjIwLjgwMDRaTTE0LjEwOTggMjAuODAwNEgxNS40MDk4VjE1LjYwMDRIMTQuMTA5OEgxMi44MDk4VjIwLjgwMDRIMTQuMTA5OFpNMTQuMTA5OCAxNS42MDA0IiBmaWxsPSJibGFjayIgZmlsbC1vcGFjaXR5PSIwLjgiIG1hc2s9InVybCgjcGF0aC0xLW91dHNpZGUtMV8xODY2XzMxMjU3KSI+PC9wYXRoPjwvZz4KPGRlZnM+PGZpbHRlciBpZD0iZmlsdGVyMF9kXzE4NjZfMzEyNTciIHg9IjAuMDAwMzkwNTMiIHk9Ii0wLjAwMDM5MDY0OSIgd2lkdGg9IjI4LjQwOTQiIGhlaWdodD0iMzIuNTAxMiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ij48L2ZlRmxvb2Q+PGZlQ29sb3JNYXRyaXggaW49IlNvdXJjZUFscGhhIiB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMTI3IDAiIHJlc3VsdD0iaGFyZEFscGhhIj48L2ZlQ29sb3JNYXRyaXg+PGZlT2Zmc2V0IGR5PSIxLjMiPjwvZmVPZmZzZXQ+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMS45NSI+PC9mZUdhdXNzaWFuQmx1cj48ZmVDb2xvck1hdHJpeCB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC4yIDAiPjwvZmVDb2xvck1hdHJpeD48ZmVCbGVuZCBtb2RlPSJub3JtYWwiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9ImVmZmVjdDFfZHJvcFNoYWRvd18xODY2XzMxMjU3Ij48L2ZlQmxlbmQ+PGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJlZmZlY3QxX2Ryb3BTaGFkb3dfMTg2Nl8zMTI1NyIgcmVzdWx0PSJzaGFwZSI+PC9mZUJsZW5kPjwvZmlsdGVyPjwvZGVmcz4KPC9zdmc+Cg==") 11 4, pointer;
+}
+
+html,
+body,
+#root,
+#root canvas {
+  cursor: var(--jr-cursor-default);
+}
+
+#root canvas.is-desk-interactive,
+#root canvas.is-desk-interactive:active,
+body.desk-hover-interactive #root canvas,
+body.desk-hover-interactive #root canvas:active {
+  cursor: var(--jr-cursor-pointer) !important;
+}
+
+.header a,
+.header button,
+.bottom-bar button,
+.object-list button,
+.palette-panel button,
+.closeup-actions button,
+.palette-panel label,
+.palette-panel input[type="checkbox"],
+#crt-os-root a,
+#crt-os-root button,
+#crt-os-root [role="button"],
+#crt-os-root [role="tab"],
+#crt-os-root summary,
+#crt-os-root select,
+#crt-os-root input[type="range"],
+#crt-os-root input[type="checkbox"],
+#crt-os-root input[type="radio"] {
+  cursor: var(--jr-cursor-pointer);
+}
+.cw-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+.cw-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 22px;
+  padding: clamp(18px, 2.8vw, 28px);
+  margin-bottom: 22px;
+  box-shadow: 0 3px 16px rgba(15, 23, 42, 0.035);
+}
+
+.cw-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.cw-card-head h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.cw-card-head p {
+  display: none;
+}
+
+.cw-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #7058d7;
+  background: #f5f3ff;
+  border: 1px solid rgba(112, 88, 215, 0.24);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.cw-pill-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cw-pill-btn {
+  appearance: none;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: #f8fafc;
+  color: #334155;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: var(--jr-cursor-pointer);
+  transition: all 0.14s ease;
+}
+
+.cw-pill-btn:hover {
+  border-color: #7058d7;
+  color: #073a9f;
+}
+
+.cw-pill-btn.is-active {
+  background: #073a9f;
+  border-color: #073a9f;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(7, 58, 159, 0.22);
+}
+.crt-lb-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  background: rgba(8, 12, 24, 0.84);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.crt-lb-shell {
+  width: min(980px, calc(var(--crt-vw, 100vw) * 0.92));
+  max-height: calc(var(--crt-vh, 100vh) * 0.88);
+  background: #111827;
+  border: 1px solid rgba(167, 139, 250, 0.35);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  color: #f8fafc;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+
+.crt-lb-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.crt-lb-meta { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.crt-lb-meta span { font-size: 12px; color: #a78bfa; }
+.crt-lb-close {
+  appearance: none; border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08); color: #ffffff;
+  width: 30px; height: 30px; border-radius: 8px; cursor: var(--jr-cursor-pointer); font-weight: 700;
+}
+.crt-lb-close:hover { background: #ec4899; border-color: #ec4899; }
+
+.crt-lb-stage {
+  position: relative;
+  flex: 1;
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 52px;
+  background: #070a12;
+}
+.crt-lb-media {
+  max-width: 100%;
+  max-height: calc(var(--crt-vh, 100vh) * 0.66);
+  border-radius: 8px;
+  object-fit: contain;
+}
+.crt-lb-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px; height: 38px; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff; font-size: 16px; font-weight: 700; cursor: var(--jr-cursor-pointer);
+}
+.crt-lb-nav.is-prev { left: 10px; }
+.crt-lb-nav.is-next { right: 10px; }
+.crt-lb-nav:hover { background: #7058d7; }
+
+.crt-lb-desc {
+  padding: 11px 16px;
+  font-size: 13px;
+  color: #cbd5e1;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+@keyframes cw-drawer-pop {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.cw-sdeck-panel {
+  position: relative;
+  margin-top: 16px;
+  padding: 20px 22px 14px;
+  background: #f2f5fb;
+  border: 1.5px solid rgba(7, 58, 159, 0.2);
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(7, 58, 159, 0.06);
+}
+.cw-sdeck-stage {
+  animation: cw-drawer-pop 0.18s ease-out;
+}
+
+.cw-sdeck-stage .cw-card {
+  margin-bottom: 6px;
+  border-color: rgba(15, 23, 42, 0.08);
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+/* 章节卡片展示区内隐藏与上方 Tag / 章节标题冗余的卡片内标题，保留筛选按钮与图例 */
+.cw-sdeck-stage .cw-card-head > div:first-child {
+  display: none;
+}
+
+.cw-sdeck-stage .cw-card-head:not(:has(button, .cw-legend)) {
+  display: none;
+}
+
+.cw-sdeck-stage .cw-card-head {
+  justify-content: flex-end;
+  margin-bottom: 12px;
+}
+
+.cw-sdeck-head:has(.cw-sdeck-desc[hidden]) {
+  margin-bottom: 10px;
+}
+
+/* ================================================================
+   C2V 中长视频生成链路 · 8 节点直出实证总控舞台（.cw-c2v-*）
+   ================================================================ */
+.cw-c2v-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cw-c2v-topo-card,
+.cw-c2v-evcard {
+  padding: 18px 20px !important;
+  margin-bottom: 0 !important;
+}
+
+.cw-c2v-canvas {
+  position: relative;
+  background-color: #f3f3f3;
+  background-image:
+    linear-gradient(to right, #e1e1e3 1px, transparent 1px),
+    linear-gradient(to bottom, #e1e1e3 1px, transparent 1px);
+  background-size: 36px 36px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 16px;
+  padding: 16px 16px 12px;
+  overflow-x: auto;
+}
+
+.cw-c2v-svg-wrap {
+  width: 100%;
+  min-width: 720px;
+  position: relative;
+  padding-bottom: 42px;
+}
+
+.cw-c2v-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  column-gap: 30px;
+  row-gap: 22px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.cw-c2v-node {
+  appearance: none;
+  text-align: center;
+  background: #ffffff;
+  border: 1.5px solid rgba(15, 23, 42, 0.11);
+  border-radius: 13px;
+  padding: 12px 10px;
+  cursor: var(--jr-cursor-pointer);
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cw-c2v-node:hover {
+  transform: translateY(-2px);
+  border-color: #7058d7;
+  box-shadow: 0 6px 16px rgba(112, 88, 215, 0.11);
+}
+
+.cw-c2v-node.is-key {
+  background: #f8f7ff;
+  border-color: rgba(112, 88, 215, 0.34);
+}
+
+.cw-c2v-node.is-active {
+  background: #073a9f;
+  border-color: #073a9f;
+  box-shadow: 0 0 0 3px rgba(7, 58, 159, 0.16), 0 8px 20px rgba(7, 58, 159, 0.18);
+}
+
+.cw-c2v-num {
+  font-size: 12px;
+  font-weight: 800;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.cw-c2v-node.is-key .cw-c2v-num {
+  color: #7058d7;
+}
+
+.cw-c2v-node.is-active .cw-c2v-num {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.cw-c2v-name {
+  font-size: 13.5px;
+  font-weight: 760;
+  color: #0f172a;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.cw-c2v-node.is-active .cw-c2v-name {
+  color: #ffffff;
+}
+
+.cw-c2v-node.n-01 { grid-column: 1; grid-row: 1 / 3; }
+.cw-c2v-node.n-02 { grid-column: 2; grid-row: 1; }
+.cw-c2v-node.n-03 { grid-column: 2; grid-row: 2; }
+.cw-c2v-node.n-04 { grid-column: 3; grid-row: 1 / 3; }
+.cw-c2v-node.n-05 { grid-column: 4; grid-row: 1; }
+.cw-c2v-node.n-06 { grid-column: 4; grid-row: 2; }
+.cw-c2v-node.n-07 { grid-column: 5; grid-row: 2; }
+.cw-c2v-node.n-08 { grid-column: 6; grid-row: 2; }
+
+.cw-c2v-wires {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cw-c2v-fbpill {
+  position: absolute;
+  bottom: 2px;
+  z-index: 3;
+  transform: translateX(-50%);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f5f3ff;
+  border: 1px solid rgba(112, 88, 215, 0.32);
+  color: #7058d7;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cw-c2v-spec {
+  margin-top: 12px;
+  padding: 13px 16px;
+  border-radius: 14px;
+  background: #f8faff;
+  border: 1.5px solid rgba(7, 58, 159, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cw-c2v-svis {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cw-c2v-sbadge {
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: #073a9f;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 760;
+}
+
+.cw-c2v-schip {
+  padding: 3px 9px;
+  border-radius: 7px;
+  background: #ffffff;
+  border: 1px solid rgba(7, 58, 159, 0.16);
+  color: #334155;
+  font-size: 12px;
+  font-weight: 680;
+}
+
+.cw-c2v-schip.is-hl {
+  background: #fef08a;
+  border-color: #d97706;
+  color: #0f172a;
+  font-weight: 800;
+}
+
+.cw-c2v-swave {
+  height: 22px;
+  width: 132px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2.5px;
+  padding: 2px 6px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(112, 88, 215, 0.2);
+}
+
+.cw-c2v-swave i {
+  display: block;
+  flex: 1;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #7058d7, #073a9f);
+}
+
+.cw-c2v-scols {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(7, 58, 159, 0.14);
+}
+
+.cw-c2v-sitem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cw-c2v-sl {
+  font-size: 12px;
+  font-weight: 750;
+  color: #7058d7;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.cw-c2v-sv {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: #0f172a;
+}
+
+.cw-c2v-sv.is-out {
+  color: #073a9f;
+}
+
+.cw-c2v-sarr {
+  color: #94a3b8;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.cw-c2v-evhost {
+  animation: cw-drawer-pop 0.18s ease-out;
+}
+
+/* 01 / 08 视频卡 */
+.cw-c2v-vframe {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0b1020;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  position: relative;
+}
+
+.cw-c2v-vtag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.74);
+  backdrop-filter: blur(6px);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.cw-c2v-vtag.is-final {
+  background: rgba(7, 58, 159, 0.9);
+}
+
+.cw-c2v-vframe video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: contain;
+  background: #0b1020;
+}
+
+.cw-c2v-deliver {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.cw-c2v-delitem {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f8faff;
+  border: 1px solid rgba(7, 58, 159, 0.14);
+}
+
+.cw-c2v-delitem span {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #7058d7;
+}
+
+.cw-c2v-delitem strong {
+  display: block;
+  font-size: 13px;
+  color: #0f172a;
+  margin: 2px 0;
+}
+
+.cw-c2v-delitem small {
+  font-size: 11.5px;
+  color: #64748b;
+}
+
+/* 02 六要素拆解卡 */
+.cw-c2v-bdtabs {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.cw-c2v-bdtab {
+  appearance: none;
+  padding: 9px 8px;
+  border-radius: 11px;
+  background: #f4f6fb;
+  border: 1.5px solid rgba(7, 58, 159, 0.12);
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: var(--jr-cursor-pointer);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+}
+
+.cw-c2v-bdtab:hover {
+  border-color: #7058d7;
+  color: #073a9f;
+  background: #eef2ff;
+}
+
+.cw-c2v-bdtab.is-active {
+  background: #073a9f;
+  border-color: #073a9f;
+  color: #ffffff;
+  box-shadow: 0 5px 14px rgba(7, 58, 159, 0.22);
+}
+
+.cw-c2v-bdtab .cw-mono {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.cw-c2v-bdscroll {
+  position: relative;
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 58, 159, 0.22) transparent;
+}
+
+.cw-c2v-bdsec {
+  flex: none;
+  padding: 14px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.cw-c2v-bdbody {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.cw-c2v-bdmedia {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cw-c2v-bdhead {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+  min-width: 0;
+}
+
+.cw-c2v-bdvid {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0b1020;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.cw-c2v-bdvid video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  object-fit: contain;
+}
+
+.cw-c2v-bdframes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.cw-c2v-bdframe {
+  position: relative;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0b1020;
+  cursor: zoom-in;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.cw-c2v-bdframe:hover {
+  transform: translateY(-2px);
+  border-color: #073a9f;
+}
+
+.cw-c2v-bdframe img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.cw-c2v-bdt {
+  position: absolute;
+  left: 6px;
+  bottom: 6px;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.74);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.cw-c2v-bdinfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 0;
+}
+
+.cw-c2v-bdtime {
+  flex: none;
+  width: fit-content;
+  padding: 2.5px 10px;
+  border-radius: 999px;
+  background: #fdf2f8;
+  border: 1px solid rgba(236, 72, 153, 0.28);
+  color: #ec4899;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.35;
+}
+
+.cw-c2v-bdname {
+  font-size: 15.5px;
+  font-weight: 780;
+  color: #0f172a;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cw-c2v-bdkws {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex: 1 1 auto;
+  gap: 8px;
+}
+
+.cw-c2v-bdkw {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  background: #f8fafc;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.cw-c2v-bdkw b {
+  color: #073a9f;
+  font-weight: 760;
+  white-space: nowrap;
+}
+
+.cw-c2v-bdapply {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #eef2ff;
+  border: 1px solid rgba(7, 58, 159, 0.18);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #073a9f;
+}
+
+.cw-c2v-bdapply strong {
+  color: #073a9f;
+}
+
+/* 03 音频驱动卡 */
+.cw-c2v-stems {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cw-c2v-stem {
+  appearance: none;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1.5px solid rgba(15, 23, 42, 0.085);
+  cursor: var(--jr-cursor-pointer);
+  transition: all 0.15s ease;
+}
+
+.cw-c2v-stem:hover {
+  border-color: #7058d7;
+  background: #ffffff;
+}
+
+.cw-c2v-stem.is-active {
+  background: #ffffff;
+  border-color: #073a9f;
+  box-shadow: 0 4px 14px rgba(7, 58, 159, 0.12);
+}
+
+.cw-c2v-sdot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.cw-c2v-stem strong {
+  display: block;
+  font-size: 13px;
+  color: #0f172a;
+}
+
+.cw-c2v-stem small {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.cw-c2v-schips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #f8faff;
+  border: 1px solid rgba(7, 58, 159, 0.15);
+  margin-bottom: 12px;
+}
+
+.cw-c2v-slbl {
+  font-size: 12px;
+  font-weight: 760;
+  margin-right: 4px;
+}
+
+.cw-c2v-fxchip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid rgba(7, 58, 159, 0.16);
+  color: #1e293b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.cw-c2v-amap {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 6px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.085);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.cw-c2v-amap img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.cw-c2v-zico {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.66);
+  color: #ffffff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.cw-c2v-amap .cw-c2v-zico { opacity: 0.82; }
+.cw-c2v-sbcard:hover .cw-c2v-zico,
+.cw-c2v-amap:hover .cw-c2v-zico { opacity: 1; }
+
+/* 04 22 镜分镜卡 */
+.cw-c2v-actbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.cw-c2v-actmeta {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 650;
+}
+
+.cw-c2v-sbgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: max-content;
+  gap: 10px;
+  align-items: start;
+}
+
+.cw-c2v-sbgrid.cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.cw-c2v-sbgrid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.cw-c2v-sbcard {
+  display: block;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+  cursor: zoom-in;
+  position: relative;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+.cw-c2v-sbcard:hover {
+  transform: translateY(-2px);
+  border-color: #073a9f;
+  box-shadow: 0 8px 20px rgba(7, 58, 159, 0.12);
+}
+
+.cw-c2v-sbcard img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 05/06/07 四环节工具卡 */
+.cw-c2v-tools {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cw-c2v-toolcol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border-radius: 16px;
+  background: #f8fafc;
+  border: 1.5px solid rgba(15, 23, 42, 0.08);
+  transition: all 0.18s ease;
+  opacity: 0.62;
+}
+
+.cw-c2v-toolcol.is-focus {
+  opacity: 1;
+  background: #f5f8ff;
+  border-color: #073a9f;
+  box-shadow: 0 6px 18px rgba(7, 58, 159, 0.12);
+}
+
+.cw-c2v-thead {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.cw-c2v-thead span {
+  font-size: 12px;
+  font-weight: 800;
+  color: #7058d7;
+}
+
+.cw-c2v-toolcol.is-focus .cw-c2v-thead span {
+  color: #073a9f;
+}
+
+.cw-c2v-thead strong {
+  font-size: 14.5px;
+  font-weight: 760;
+  color: #0f172a;
+}
+
+.cw-c2v-tillus {
+  height: 82px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.cw-c2v-tpill {
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid rgba(112, 88, 215, 0.24);
+  color: #7058d7;
+  font-size: 12px;
+  font-weight: 760;
+  text-align: center;
+}
+
+.cw-c2v-toolcol.is-focus .cw-c2v-tpill {
+  background: #073a9f;
+  border-color: #073a9f;
+  color: #ffffff;
+}
+
+.cw-c2v-tio {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(7, 58, 159, 0.16);
+  font-size: 12px;
+}
+
+.cw-c2v-tiorow {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.cw-c2v-tiorow .is-in,
+.cw-c2v-tiorow .is-out {
+  font-size: 10.5px;
+  font-weight: 750;
+  padding: 1px 6px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+
+.cw-c2v-tiorow .is-in { background: #f1f5f9; color: #475569; }
+.cw-c2v-tiorow .is-out { background: #eef2ff; color: #073a9f; }
+.cw-c2v-tiorow span:last-child { color: #1e293b; font-weight: 600; }
+
+.cw-c2v-mechs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.cw-c2v-mech {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f8fafc;
+  border: 1px solid rgba(15, 23, 42, 0.085);
+}
+
+.cw-c2v-mico {
+  width: 48px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(7, 58, 159, 0.11);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cw-c2v-mech strong {
+  display: block;
+  font-size: 13px;
+  color: #0f172a;
+}
+
+.cw-c2v-mech span {
+  display: block;
+  font-size: 11.5px;
+  color: #64748b;
+  margin-top: 1px;
+}
+
+@media (max-width: 420px) {
+  .cw-c2v-bdbody,
+  .cw-c2v-tools,
+  .cw-c2v-mechs,
+  .cw-c2v-deliver {
+    grid-template-columns: 1fr;
+  }
+  .cw-c2v-bdtabs { grid-template-columns: repeat(3, 1fr); }
+  .cw-c2v-stems { grid-template-columns: repeat(2, 1fr); }
+  .cw-c2v-sbgrid,
+  .cw-c2v-sbgrid.cols-4,
+  .cw-c2v-sbgrid.cols-5 { grid-template-columns: repeat(2, 1fr); }
+}
+.crt-window--project.is-wide-stage .cw-sdeck-panel {
+  box-sizing: border-box;
+  height: clamp(468px, calc(var(--crt-vh, 100vh) - 262px), 620px);
+  display: flex;
+  flex-direction: column;
+  padding: 12px 16px 13px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-head {
+  flex: none;
+  margin-bottom: 8px;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-head:has(.cw-sdeck-desc[hidden]) {
+  margin-bottom: 7px;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-subbar {
+  flex: none;
+  margin-bottom: 9px;
+  padding: 6px 10px;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-stage {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 58, 159, 0.22) transparent;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-stage:has(.cw-c2v-wrap.is-split-vertical) {
+  overflow: hidden;
+}
+
+.crt-window--project.is-wide-stage .cw-sdeck-stage > .cw-card {
+  flex: 1 0 auto;
+  min-height: 100%;
+  margin-bottom: 0;
+  box-sizing: border-box;
+}
+
+/* 第 2 部分：C2V 制作链路 · 左竖排 8 节点流程 + 右定高大舞台实证 */
+.crt-window--project.is-wide-stage .cw-c2v-wrap.is-split-vertical {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 388px minmax(0, 1fr);
+  gap: 14px;
+  height: 100%;
+  min-height: 0;
+  align-items: stretch;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-topo-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  min-height: 0;
+  padding: 12px 13px !important;
+  overflow: hidden;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-canvas {
+  box-sizing: border-box;
+  flex: 1 1 0%;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 12px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 58, 159, 0.2) transparent;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-svg-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding-bottom: 0;
+  padding-right: 42px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(6, auto);
+  column-gap: 32px;
+  row-gap: clamp(23px, calc(var(--crt-vh, 100vh) * 0.028), 30px);
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node {
+  padding: 7px 8px;
+  border-radius: 10px;
+  gap: 5px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-num {
+  font-size: 11px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-name {
+  font-size: 12.5px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-01 { grid-column: 1 / 3; grid-row: 1; justify-self: center; width: 150px; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-02 { grid-column: 1; grid-row: 2; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-03 { grid-column: 2; grid-row: 2; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-04 { grid-column: 1 / 3; grid-row: 3; justify-self: center; width: 150px; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-05 { grid-column: 1; grid-row: 4; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-06 { grid-column: 2; grid-row: 4; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-07 { grid-column: 1 / 3; grid-row: 5; justify-self: center; width: 150px; }
+.cw-c2v-wrap.is-split-vertical .cw-c2v-node.n-08 { grid-column: 1 / 3; grid-row: 6; justify-self: center; width: 150px; }
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-fbpill {
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  padding: 7px 4px;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-spec {
+  box-sizing: border-box;
+  flex: none;
+  margin-top: 0;
+  padding: 10px 12px;
+  gap: 6px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-scols {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding-top: 6px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-sarr {
+  display: none;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-sitem {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 8px;
+  align-items: baseline;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-sv {
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* 右侧实证大舞台 */
+.cw-c2v-wrap.is-split-vertical .cw-c2v-evhost {
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-evcard {
+  box-sizing: border-box;
+  flex: 1 1 0%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 13px 15px !important;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 58, 159, 0.22) transparent;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-vframe {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-vframe video {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-deliver {
+  flex: none;
+  margin-top: 9px;
+  gap: 8px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-delitem {
+  padding: 7px 10px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-delitem strong {
+  font-size: 12.5px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-delitem small {
+  font-size: 11px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdtabs {
+  flex: none;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdtab {
+  padding: 6.5px 6px;
+  font-size: 12.5px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdscroll {
+  flex: 1 1 0%;
+  min-height: 0;
+  gap: 10px;
+  padding: 2px 6px 4px 0;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdsec {
+  padding: 11px 12px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdbody {
+  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdhead {
+  gap: 8px;
+  margin-bottom: 7px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdframes {
+  margin-top: 6px;
+  gap: 6px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdinfo {
+  gap: 7px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdname {
+  font-size: clamp(13px, calc(var(--crt-vw, 100vw) * 0.0102), 14.5px);
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdkws {
+  gap: 7px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdkw {
+  padding: 7px 10px;
+  font-size: 12.2px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-bdapply {
+  padding: 8px 10px;
+  font-size: 12.2px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-stems {
+  flex: none;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-stem {
+  padding: 6.5px 9px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-schips {
+  flex: none;
+  padding: 6px 10px;
+  margin-bottom: 7px;
+  gap: 6px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-amap {
+  box-sizing: border-box;
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-amap img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-actbar {
+  flex: none;
+  margin-bottom: 9px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-sbscroll {
+  flex: 1 1 0%;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 6px 8px 10px 4px;
+  margin: -4px -4px 0 -4px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(7, 58, 159, 0.22) transparent;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-sbgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: max-content;
+  gap: 10px;
+  align-items: start;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tools {
+  flex: 1 1 0%;
+  min-height: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-toolcol {
+  padding: 9px 12px;
+  gap: 5px;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-thead {
+  flex: none;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-thead strong {
+  font-size: 13.5px;
+  line-height: 1.25;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tillus {
+  flex: 1 1 0%;
+  min-height: 40px;
+  height: 0;
+  padding: 4px 10px;
+  overflow: hidden;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tillus svg {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  max-height: 58px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tpill {
+  flex: none;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  line-height: 1.25;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tio {
+  flex: none;
+  margin-top: 0;
+  padding-top: 5px;
+  gap: 2px;
+  font-size: 11.5px;
+  line-height: 1.3;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tiorow {
+  min-width: 0;
+  align-items: center;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-tiorow span:last-child {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-mechs {
+  flex: none;
+  margin-top: 8px;
+  gap: 8px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-mech {
+  padding: 7px 10px;
+  gap: 8px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-mico {
+  width: 42px;
+  height: 30px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-mech strong {
+  font-size: 12.5px;
+}
+
+.cw-c2v-wrap.is-split-vertical .cw-c2v-mech span {
+  font-size: 11px;
+}
+#frame .cw-sdeck-panel {margin-top:0}
+</style><meta name="robots" content="noindex,nofollow,noarchive"></head>
+<body><div id="crt-os-root">
+<div id="frame"><main class="crt-window--project is-wide-stage">
+<div class="cw-sdeck-panel"><div class="cw-sdeck-stage"></div></div>
+</main></div>
+<div class="crt-lightbox-host"></div></div>
+<template id="original-assets">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/01-medium-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/01-medium-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/01-medium-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/01-medium-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/01-medium-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/01-medium-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/01-medium-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/01-medium-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/01-medium.mp4" src="crt-os/assets/c2v_pipeline/breakdown/01-medium.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/02-type-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/02-type-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/02-type-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/02-type-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/02-type-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/02-type-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/02-type-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/02-type-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/02-type.mp4" src="crt-os/assets/c2v_pipeline/breakdown/02-type.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/03-marks-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/03-marks-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/03-marks-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/03-marks-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/03-marks-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/03-marks-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/03-marks-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/03-marks-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/03-marks.mp4" src="crt-os/assets/c2v_pipeline/breakdown/03-marks.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/04-color-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/04-color-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/04-color-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/04-color-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/04-color-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/04-color-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/04-color-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/04-color-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/04-color.mp4" src="crt-os/assets/c2v_pipeline/breakdown/04-color.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/05-transition-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/05-transition-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/05-transition-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/05-transition-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/05-transition-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/05-transition-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/05-transition-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/05-transition-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/05-transition.mp4" src="crt-os/assets/c2v_pipeline/breakdown/05-transition.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/06-motion-1.webp" src="crt-os/assets/c2v_pipeline/breakdown/06-motion-1.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/06-motion-2.webp" src="crt-os/assets/c2v_pipeline/breakdown/06-motion-2.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/06-motion-3.webp" src="crt-os/assets/c2v_pipeline/breakdown/06-motion-3.webp">
+<img data-key="crt-os/assets/c2v_pipeline/breakdown/06-motion-poster.webp" src="crt-os/assets/c2v_pipeline/breakdown/06-motion-poster.webp">
+<source data-key="crt-os/assets/c2v_pipeline/breakdown/06-motion.mp4" src="crt-os/assets/c2v_pipeline/breakdown/06-motion.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/c2v_audio_map.png" src="crt-os/assets/c2v_pipeline/c2v_audio_map.png">
+<img data-key="crt-os/assets/c2v_pipeline/c2v_final_100s.webp" src="crt-os/assets/c2v_pipeline/c2v_final_100s.webp">
+<source data-key="crt-os/assets/c2v_pipeline/c2v_final_100s.mp4" src="crt-os/assets/c2v_pipeline/c2v_final_100s.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/c2v_ref_video.webp" src="crt-os/assets/c2v_pipeline/c2v_ref_video.webp">
+<source data-key="crt-os/assets/c2v_pipeline/c2v_ref_video.mp4" src="crt-os/assets/c2v_pipeline/c2v_ref_video.mp4">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n01.webp" src="crt-os/assets/c2v_pipeline/storyboard/n01.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n02.webp" src="crt-os/assets/c2v_pipeline/storyboard/n02.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n03.webp" src="crt-os/assets/c2v_pipeline/storyboard/n03.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n04.webp" src="crt-os/assets/c2v_pipeline/storyboard/n04.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n05.webp" src="crt-os/assets/c2v_pipeline/storyboard/n05.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n06.webp" src="crt-os/assets/c2v_pipeline/storyboard/n06.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n07.webp" src="crt-os/assets/c2v_pipeline/storyboard/n07.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n08.webp" src="crt-os/assets/c2v_pipeline/storyboard/n08.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n09.webp" src="crt-os/assets/c2v_pipeline/storyboard/n09.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n10.webp" src="crt-os/assets/c2v_pipeline/storyboard/n10.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n11.webp" src="crt-os/assets/c2v_pipeline/storyboard/n11.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n12.webp" src="crt-os/assets/c2v_pipeline/storyboard/n12.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n13.webp" src="crt-os/assets/c2v_pipeline/storyboard/n13.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n14.webp" src="crt-os/assets/c2v_pipeline/storyboard/n14.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n15.webp" src="crt-os/assets/c2v_pipeline/storyboard/n15.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n16.webp" src="crt-os/assets/c2v_pipeline/storyboard/n16.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n17.webp" src="crt-os/assets/c2v_pipeline/storyboard/n17.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n18.webp" src="crt-os/assets/c2v_pipeline/storyboard/n18.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n19.webp" src="crt-os/assets/c2v_pipeline/storyboard/n19.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n20.webp" src="crt-os/assets/c2v_pipeline/storyboard/n20.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n21.webp" src="crt-os/assets/c2v_pipeline/storyboard/n21.webp">
+<img data-key="crt-os/assets/c2v_pipeline/storyboard/n22.webp" src="crt-os/assets/c2v_pipeline/storyboard/n22.webp">
+</template>
+<script>
+(function(){
+'use strict';
+const assetMap = new Map(Array.from(document.getElementById('original-assets').content.querySelectorAll('[data-key]'), el=>[el.dataset.key,el.getAttribute('src')]));
+window.__CRT_RESOLVE_ASSET__ = key=>assetMap.get(key)||key;
+const state = {lightbox:null};
+const lightboxHost = document.querySelector('.crt-lightbox-host');
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function resolveAsset(path) {
+    if (!path) return '';
+    if (typeof window.__CRT_RESOLVE_ASSET__ === 'function') {
+      return window.__CRT_RESOLVE_ASSET__(path);
+    }
+    return path;
+  }
+
+  function crtRect(el) {
+    const r = el.getBoundingClientRect();
+    const z = window.__CRT_ZOOM__ || 1;
+    if (z === 1) return r;
+    return {
+      left: r.left / z,
+      right: r.right / z,
+      top: r.top / z,
+      bottom: r.bottom / z,
+      width: r.width / z,
+      height: r.height / z
+    };
+  }
+
+  function releaseMediaIn(container) {
+    if (!container) return;
+    container.querySelectorAll('[data-crt-cleanup]').forEach(function (el) {
+      if (typeof el._crtCleanup === 'function') {
+        try { el._crtCleanup(); } catch (_) {}
+      }
+    });
+    container.querySelectorAll('video').forEach(function (v) {
+      try {
+        v.pause();
+        v.removeAttribute('src');
+        v.load();
+      } catch (_) {}
+    });
+  }
+
+  function openLightbox(items, index) {
+    if (!items || !items.length) return;
+    state.lightbox = { items: items, index: Math.max(0, Math.min(items.length - 1, index || 0)) };
+    renderLightbox();
+  }
+
+  function closeLightbox() {
+    state.lightbox = null;
+    if (lightboxHost) {
+      releaseMediaIn(lightboxHost);
+      lightboxHost.innerHTML = '';
+    }
+  }
+
+  function stepLightbox(delta) {
+    if (!state.lightbox) return;
+    const n = state.lightbox.items.length;
+    if (n <= 1) return;
+    state.lightbox.index = (state.lightbox.index + delta + n) % n;
+    renderLightbox();
+  }
+
+  function renderLightbox() {
+    if (!lightboxHost) return;
+    lightboxHost.innerHTML = '';
+    if (!state.lightbox) return;
+
+    const lb = state.lightbox;
+    const item = lb.items[lb.index];
+    const overlay = document.createElement('div');
+    overlay.className = 'crt-lb-backdrop';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+
+    const mediaHTML = (item.kind === 'anim' || item.kind === 'video')
+      ? '<video class="crt-lb-media" src="' + esc(resolveAsset(item.src)) + '" poster="' + esc(resolveAsset(item.poster)) + '" controls autoplay muted loop playsinline></video>'
+      : '<img class="crt-lb-media" src="' + esc(resolveAsset(item.src)) + '" alt="' + esc(item.title || '') + '">';
+
+    overlay.innerHTML =
+      '<div class="crt-lb-shell">' +
+        '<div class="crt-lb-topbar">' +
+          '<div class="crt-lb-meta">' +
+            '<span class="cw-mono">' + (lb.index + 1) + ' / ' + lb.items.length + '</span>' +
+            '<strong>' + esc(item.title || '') + '</strong>' +
+          '</div>' +
+          '<button type="button" class="crt-lb-close" aria-label="关闭灯箱">✕</button>' +
+        '</div>' +
+        '<div class="crt-lb-stage">' +
+          (lb.items.length > 1 ? '<button type="button" class="crt-lb-nav is-prev" aria-label="上一张">←</button>' : '') +
+          mediaHTML +
+          (lb.items.length > 1 ? '<button type="button" class="crt-lb-nav is-next" aria-label="下一张">→</button>' : '') +
+        '</div>' +
+        (item.desc ? '<div class="crt-lb-desc">' + esc(item.desc) + '</div>' : '') +
+      '</div>';
+
+    overlay.addEventListener('click', function (e) {
+      if (e.target === overlay) closeLightbox();
+    });
+    overlay.querySelector('.crt-lb-close').addEventListener('click', closeLightbox);
+    const prevBtn = overlay.querySelector('.is-prev');
+    const nextBtn = overlay.querySelector('.is-next');
+    if (prevBtn) prevBtn.addEventListener('click', function () { stepLightbox(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { stepLightbox(1); });
+
+    lightboxHost.appendChild(overlay);
+    const lbVid = overlay.querySelector('video');
+    if (lbVid) {
+      lbVid.muted = true;
+      lbVid.defaultMuted = true;
+      lbVid.play().catch(function () {});
+    }
+  }
+
+  function renderC2VPipelineStage(b, openLightbox) {
+    const BASE = (b && b.basePath) || 'crt-os/assets/c2v_pipeline';
+    const wrap = document.createElement('div');
+    wrap.className = 'cw-c2v-wrap';
+
+    const TOPO_NODES = [
+      { id: '01', cls: 'n-01', name: '定义内容', tags: ['100s 知识科普命题', '一只轮子贯穿母题', '1080p / 30fps'], input: '主题 + 视觉参考片', action: '锁定叙事主线与成片规格', output: '确认脚本与输入素材', evidence: 'ref' },
+      { id: '02', cls: 'n-02 is-key', name: '参考拆解', tags: ['介质', '文字', '标注', '色彩', '转场', '运动'], input: '视觉参考片', action: '分析原片介质、文字、标注、色彩、转场、运动', output: '手法 → 镜头对照表', evidence: 'bd' },
+      { id: '03', cls: 'n-03 is-key', name: '音乐分析', kind: 'wave', tags: ['117.994 BPM', '拍点', '起音', 'Demucs 分轨能量'], input: '背景配乐', action: '分轨检测 + 拍点强拍对齐', output: '统一音乐时间轴', evidence: 'audio' },
+      { id: '04', cls: 'n-04 is-key', name: '确认分镜', tags: ['N01–N03 序幕', 'N04–N08 一幕', 'N09–N13 二幕', 'N14–N17 三幕', 'N18–N22 尾声'], input: '视觉规则 + 音乐轴', action: '具体分镜规划', output: '分镜总图', evidence: 'sb' },
+      { id: '05', cls: 'n-05', name: '准备素材', tags: ['实拍素材检索', '字体准备', '来源与许可记录'], input: '分镜素材需求', action: 'Agent 自动检索并登记许可', output: '实拍素材库', evidence: 'tools', focusTools: [0] },
+      { id: '06', cls: 'n-06 is-key', name: '实现动画', kind: 'layers', tags: ['纸面层', '轮子层', '词卡层', '分层相机 + 音乐响应'], input: '统一风格元素 + 拍点', action: '分层相机 + 快门累积 + 音乐响应', output: '连续镜头动画', evidence: 'tools', focusTools: [1, 2] },
+      { id: '07', cls: 'n-07', name: '渲染混音', tags: ['逐帧画面渲染', 'SRT 字幕', '多轨混音', '切点验收'], input: '镜头动画 + 字幕音轨', action: 'HyperFrames 合成与切点验收', output: '可局部重算成片', evidence: 'tools', focusTools: [3] },
+      { id: '08', cls: 'n-08', name: '检查交付', tags: ['99.7s 成片 MP4', 'SRT 字幕', '可重渲染工程', '复用 Skill'], input: '验收通过的全片帧', action: '导出成片并沉淀复用 Skill', output: '99.7s 成片 + 工程', evidence: 'final' }
+    ];
+
+    const BREAKDOWN = [
+      {
+        num: '01', title: '介质', time: '00:09 – 00:16',
+        name: '蓝紫网点 × 彩色主体拼贴',
+        kws: [
+          ['印刷材质', '蓝紫斜向网点叠粉蓝色层，非发光灯珠'],
+          ['主体留色', '红橙主体置于竖向图块，保留鲜明体积感'],
+          ['纹理承接', '主体退场后网点与虚线椭圆延续过渡']
+        ],
+        apply: 'N02 / N14 · 蓝紫印刷网点承载红橙木轮',
+        frames: [
+          { t: '9.5s', src: BASE + '/breakdown/01-medium-1.webp' },
+          { t: '11.5s', src: BASE + '/breakdown/01-medium-2.webp' },
+          { t: '12.5s', src: BASE + '/breakdown/01-medium-3.webp' }
+        ],
+        video: BASE + '/breakdown/01-medium.mp4',
+        poster: BASE + '/breakdown/01-medium-poster.webp'
+      },
+      {
+        num: '02', title: '文字', time: '00:41 – 00:58',
+        name: '正文 → 关键词 → 词卡重组标题',
+        kws: [
+          ['色块强调', '横线纸左对齐正文，多色块高亮关键词'],
+          ['镜头推近', '依次放大关键词，无衬线混排衬线斜体'],
+          ['脱离重组', '正文淡出，彩色词卡飞出重组为大标题']
+        ],
+        apply: 'N01 / N06 / N07 · 关键词「瞬间」「模糊」脱离成叠',
+        frames: [
+          { t: '43.3s', src: BASE + '/breakdown/02-type-1.webp' },
+          { t: '51.6s', src: BASE + '/breakdown/02-type-2.webp' },
+          { t: '55.0s', src: BASE + '/breakdown/02-type-3.webp' }
+        ],
+        video: BASE + '/breakdown/02-type.mp4',
+        poster: BASE + '/breakdown/02-type-poster.webp'
+      },
+      {
+        num: '03', title: '标注', time: '00:29.5 – 00:37',
+        name: '手绘圈线 × 紫色轮廓 × 黄色便签',
+        kws: [
+          ['手绘聚焦', '紫色偏移轮廓配不规则细线环绕重点'],
+          ['问题便签', '半透明胶带黄色便签与切块同屏出现'],
+          ['视觉串联', '粗黑问号连接左侧提问与右侧主体画面']
+        ],
+        apply: 'N10 / N11 · 黄色便签「它真的在倒转吗？」+ 角度标注',
+        frames: [
+          { t: '30.5s', src: BASE + '/breakdown/03-marks-1.webp' },
+          { t: '33.7s', src: BASE + '/breakdown/03-marks-2.webp' },
+          { t: '35.2s', src: BASE + '/breakdown/03-marks-3.webp' }
+        ],
+        video: BASE + '/breakdown/03-marks.mp4',
+        poster: BASE + '/breakdown/03-marks-poster.webp'
+      },
+      {
+        num: '04', title: '色彩', time: '01:01.5 – 01:10',
+        name: '五组整屏强色随拍切换',
+        kws: [
+          ['成组换色', '绿 / 珊瑚红 / 淡紫 / 明黄 / 钴蓝踩拍快切'],
+          ['低阶双色', '实拍背景压成少量色阶，突出中心文字'],
+          ['留白呼吸', '中心阅读锚点固定，强色后回米白纸底']
+        ],
+        apply: 'N04 / N05 / N13 / N14 · 五幕双色印刷与白纸停顿交替',
+        frames: [
+          { t: '62.7s', src: BASE + '/breakdown/04-color-1.webp' },
+          { t: '64.0s', src: BASE + '/breakdown/04-color-2.webp' },
+          { t: '68.2s', src: BASE + '/breakdown/04-color-3.webp' }
+        ],
+        video: BASE + '/breakdown/04-color.mp4',
+        poster: BASE + '/breakdown/04-color-poster.webp'
+      },
+      {
+        num: '05', title: '转场', time: '00:26 – 00:31.5',
+        name: '缩略图阵列 → 选中放大 → 轮廓剪贴',
+        kws: [
+          ['小图阵列', '浅紫底上多张小缩略图横向更替'],
+          ['主体放大', '单张竖图突出放大，承接视觉焦点'],
+          ['轮廓切换', '矩形图直接转为边缘剪贴进入下一场景']
+        ],
+        apply: 'N09 → N10 · 缩略图阵列放大主轮子平滑入第二幕',
+        frames: [
+          { t: '27.2s', src: BASE + '/breakdown/05-transition-1.webp' },
+          { t: '29.4s', src: BASE + '/breakdown/05-transition-2.webp' },
+          { t: '30.5s', src: BASE + '/breakdown/05-transition-3.webp' }
+        ],
+        video: BASE + '/breakdown/05-transition.mp4',
+        poster: BASE + '/breakdown/05-transition-poster.webp'
+      },
+      {
+        num: '06', title: '运动', time: '01:43.5 – 01:50.5',
+        name: '极近特写 → 极速拉远 → 图块视差群',
+        kws: [
+          ['尺度反差', '大特写瞬间拉远露出小型图像群'],
+          ['多层交叠', '矩形图块错位放大并产生前后遮挡'],
+          ['网点退场', '外圈逐步转低色阶网点移出，让出片尾']
+        ],
+        apply: 'N18 → N21 · 轮毂极近特写拉远为六图块视差收尾',
+        frames: [
+          { t: '104.5s', src: BASE + '/breakdown/06-motion-1.webp' },
+          { t: '106.5s', src: BASE + '/breakdown/06-motion-2.webp' },
+          { t: '109.2s', src: BASE + '/breakdown/06-motion-3.webp' }
+        ],
+        video: BASE + '/breakdown/06-motion.mp4',
+        poster: BASE + '/breakdown/06-motion-poster.webp'
+      }
+    ];
+
+    const STEMS = [
+      { name: 'low 包络', sub: '< 150 Hz', color: '#60a5fa', chips: ['背景网点缩放 ×(0.80+0.42·low)', '粉版浓度呼吸', '三色块大小/透明度', '图块底色光晕'] },
+      { name: '底鼓 kick', sub: '重音脉冲', color: '#ef4444', chips: ['镜头轻推 1.6% + 回弹', '粉版水平错位 ≤9px', '轮子青色鬼影错位', '纸片上跳', '色差 +0.5px'] },
+      { name: '军鼓 snare', sub: '切分顿点', color: '#073a9f', chips: ['纸片翻面半圈', '轮子黄高光错位', '色块位移', '齿轮描边错位', '印章落下'] },
+      { name: '踩镲 hat', sub: '高频碎拍', color: '#059669', chips: ['刻度环主刻度伸长', '背景纸片高频生成', '尺子刻度实时伸缩'] },
+      { name: '拍 / 强拍', sub: '118 BPM', color: '#7058d7', chips: ['齿轮每拍跳一齿', '尺子每八分一刻度', '色标每拍一格', '强拍切换构图'] }
+    ];
+
+    const ACTS = [
+      { label: '全部 22 镜', time: '0.00 – 99.70s', shots: Array.from({ length: 22 }, function (_, i) { return 'N' + String(i + 1).padStart(2, '0'); }) },
+      { label: '序幕', time: '0.00 – 12.22s', shots: ['N01', 'N02', 'N03'] },
+      { label: '第一幕', time: '12.22 – 34.59s', shots: ['N04', 'N05', 'N06', 'N07', 'N08'] },
+      { label: '第二幕', time: '34.59 – 65.10s', shots: ['N09', 'N10', 'N11', 'N12', 'N13'] },
+      { label: '第三幕', time: '65.10 – 83.41s', shots: ['N14', 'N15', 'N16', 'N17'] },
+      { label: '第四幕 & 结尾', time: '83.41 – 99.70s', shots: ['N18', 'N19', 'N20', 'N21', 'N22'] }
+    ];
+
+    const TOOLS = [
+      {
+        num: '01', name: '自主获取素材', tool: 'Asset Discovery Skill',
+        inTxt: '分镜实拍需求', outTxt: '实拍素材 + 许可清单',
+        svg: '<svg width="160" height="58" viewBox="0 0 160 58" fill="none"><rect x="4" y="4" width="152" height="16" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/><circle cx="14" cy="12" r="3.5" stroke="#7058d7" stroke-width="1.5"/><path d="M17 15l2.5 2.5" stroke="#7058d7" stroke-width="1.5" stroke-linecap="round"/><rect x="24" y="9" width="70" height="6" rx="3" fill="#cbd5e1"/><rect x="8" y="26" width="44" height="26" rx="6" fill="#eef2ff" stroke="#7058d7"/><path d="M16 44l8-8 6 5 10-9" stroke="#073a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="26" width="44" height="26" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><circle cx="80" cy="39" r="7" stroke="#64748b" stroke-width="1.4" stroke-dasharray="3 2"/><rect x="108" y="26" width="44" height="26" rx="6" fill="#fdf2f8" stroke="#ec4899"/><path d="M122 39l5 5 10-10" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+      },
+      {
+        num: '02', name: '统一视觉风格', tool: 'Python / Skia · OpenCV',
+        inTxt: '实拍素材 + 字体', outTxt: '双色调 / 网点 / 线栅元素',
+        svg: '<svg width="160" height="58" viewBox="0 0 160 58" fill="none"><rect x="6" y="8" width="38" height="42" rx="7" fill="#f1f5f9" stroke="#94a3b8"/><path d="M12 40l8-11 7 7 6-5 6 9H12z" fill="#cbd5e1"/><path d="M49 29h14m0 0l-4-4m4 4l-4 4" stroke="#7058d7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="68" y="8" width="26" height="42" rx="6" fill="#ede9fe" stroke="#7058d7"/><polygon points="81,17 90,41 72,41" fill="#7058d7" opacity="0.8"/><rect x="98" y="8" width="26" height="42" rx="6" fill="#eef2ff" stroke="#073a9f"/><g fill="#073a9f" opacity="0.55"><circle cx="105" cy="18" r="1.5"/><circle cx="111" cy="18" r="1.5"/><circle cx="117" cy="18" r="1.5"/><circle cx="105" cy="26" r="1.5"/><circle cx="111" cy="26" r="1.5"/><circle cx="117" cy="26" r="1.5"/><circle cx="105" cy="34" r="1.5"/><circle cx="111" cy="34" r="1.5"/><circle cx="117" cy="34" r="1.5"/><circle cx="105" cy="42" r="1.5"/><circle cx="111" cy="42" r="1.5"/><circle cx="117" cy="42" r="1.5"/></g><rect x="128" y="8" width="26" height="42" rx="6" fill="#fdf2f8" stroke="#ec4899"/><text x="141" y="34" text-anchor="middle" font-size="13" font-weight="800" fill="#ec4899">Aa</text></svg>'
+      },
+      {
+        num: '03', name: '实现镜头动画', tool: 'LED Screen Film · pdoom',
+        inTxt: '统一元素 + 音乐轴', outTxt: '分层相机连续镜头',
+        svg: '<svg width="160" height="58" viewBox="0 0 160 58" fill="none"><rect x="10" y="6" width="84" height="34" rx="6" fill="#f8fafc" stroke="#cbd5e1"/><rect x="18" y="12" width="84" height="34" rx="6" fill="#ffffff" stroke="#7058d7" stroke-width="1.5"/><circle cx="72" cy="29" r="12" stroke="#073a9f" stroke-width="1.8"/><path d="M72 17v24M60 29h24M63.5 20.5l17 17" stroke="#073a9f" stroke-width="1.2"/><path d="M72 29l11-4" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/><rect x="26" y="21" width="26" height="14" rx="4" fill="#fef08a"/><text x="39" y="31" text-anchor="middle" font-size="9" font-weight="800" fill="#0f172a">模糊</text><rect x="118" y="18" width="24" height="18" rx="4" fill="#eef2ff" stroke="#073a9f" stroke-width="1.5"/><polygon points="142,23 152,18 152,36 142,31" fill="#eef2ff" stroke="#073a9f" stroke-width="1.5"/><path d="M114 27h-8" stroke="#ec4899" stroke-width="1.6" stroke-dasharray="2 2"/></svg>'
+      },
+      {
+        num: '04', name: '最终渲染校验', tool: 'HyperFrames',
+        inTxt: '镜头 + 字幕 + 音轨', outTxt: '100s 成片 + 可改工程',
+        svg: '<svg width="160" height="58" viewBox="0 0 160 58" fill="none"><rect x="8" y="6" width="144" height="15" rx="7" fill="#eef2ff" stroke="#073a9f"/><text x="80" y="17" text-anchor="middle" font-size="9.5" font-weight="800" fill="#073a9f">HyperFrames RENDER</text><rect x="8" y="26" width="50" height="26" rx="6" fill="#0f172a"/><polygon points="29,34 29,44 38,39" fill="#ffffff"/><rect x="66" y="27" width="86" height="6" rx="3" fill="#dbeafe"/><rect x="66" y="27" width="54" height="6" rx="3" fill="#073a9f"/><rect x="66" y="36" width="86" height="6" rx="3" fill="#ede9fe"/><rect x="66" y="36" width="68" height="6" rx="3" fill="#7058d7"/><rect x="66" y="45" width="86" height="6" rx="3" fill="#fce7f3"/><rect x="66" y="45" width="76" height="6" rx="3" fill="#ec4899"/></svg>'
+      }
+    ];
+
+    const waveH = [24, 46, 80, 56, 94, 36, 68, 86, 48, 96, 62, 32, 76, 88, 46, 72];
+    const uid = 'c2v_' + Math.random().toString(36).slice(2, 7);
+    let activeId = (b && b.defaultNode) || '02';
+    let bdIdx = 0;
+    let stemIdx = 0;
+    let actIdx = 0;
+
+    const topoCard = document.createElement('div');
+    topoCard.className = 'cw-card cw-c2v-topo-card';
+    topoCard.innerHTML =
+      '<div class="cw-c2v-canvas">' +
+        '<div class="cw-c2v-svg-wrap">' +
+          '<svg class="cw-c2v-wires"></svg>' +
+          '<div class="cw-c2v-grid">' +
+            TOPO_NODES.map(function (n) {
+              return (
+                '<button type="button" class="cw-c2v-node ' + n.cls + '" data-nid="' + n.id + '">' +
+                  '<span class="cw-c2v-name">' + esc(n.name) + '</span>' +
+                '</button>'
+              );
+            }).join('') +
+          '</div>' +
+          '<div class="cw-c2v-fbpill">↺ 反馈闭环 · 按镜头局部重渲染</div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="cw-c2v-spec"></div>';
+
+    const evHost = document.createElement('div');
+    evHost.className = 'cw-c2v-evhost';
+
+    wrap.appendChild(topoCard);
+    wrap.appendChild(evHost);
+
+    const svgWrap = topoCard.querySelector('.cw-c2v-svg-wrap');
+    const svgEl = topoCard.querySelector('.cw-c2v-wires');
+    const fbPill = topoCard.querySelector('.cw-c2v-fbpill');
+    const specEl = topoCard.querySelector('.cw-c2v-spec');
+
+    function drawWires() {
+      const isVertical = Boolean(wrap.closest('.is-wide-stage')) && (window.__CRT_VIRTUAL_WIDTH__ || window.innerWidth) > 1040;
+      wrap.classList.toggle('is-split-vertical', isVertical);
+      fbPill.textContent = isVertical ? '↺ 局部重渲染' : '↺ 反馈闭环 · 按镜头局部重渲染';
+
+      const wr = crtRect(svgWrap);
+      if (!wr.width || !wr.height) return;
+      const box = {};
+      topoCard.querySelectorAll('.cw-c2v-node').forEach(function (el) {
+        const r = crtRect(el);
+        box[el.dataset.nid] = {
+          l: r.left - wr.left, r: r.right - wr.left,
+          t: r.top - wr.top, b: r.bottom - wr.top,
+          cx: (r.left + r.right) / 2 - wr.left, cy: (r.top + r.bottom) / 2 - wr.top
+        };
+      });
+      if (!box['01'] || !box['08']) return;
+      svgEl.setAttribute('viewBox', '0 0 ' + Math.round(wr.width) + ' ' + Math.round(wr.height));
+
+      const defs =
+        '<defs>' +
+          '<marker id="' + uid + '_b" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2,1.8 L7.5,5 L2,8.2" fill="none" stroke="#073a9f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+          '<marker id="' + uid + '_p" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2,1.8 L7.5,5 L2,8.2" fill="none" stroke="#7058d7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+          '<marker id="' + uid + '_g" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M2,1.8 L7.5,5 L2,8.2" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+        '</defs>';
+
+      if (isVertical) {
+        function orthoV(x1, y1, x2, y2) {
+          const dx = x2 - x1;
+          if (Math.abs(dx) < 2) return 'M ' + x1 + ' ' + y1 + ' V ' + y2;
+          const dy = y2 - y1;
+          /* 水平转折线偏上放置，保证下方留出充足直线段容纳箭头，绝不与圆角重叠或歪斜 */
+          const my = y1 + Math.max(6, Math.round(dy * 0.36));
+          const r = Math.max(1, Math.min(5, Math.abs(dx) / 2, my - y1 - 1, y2 - my - 6));
+          const s = dx > 0 ? 1 : -1;
+          return 'M ' + x1 + ' ' + y1 +
+            ' V ' + (my - r) +
+            ' Q ' + x1 + ' ' + my + ' ' + (x1 + s * r) + ' ' + my +
+            ' H ' + (x2 - s * r) +
+            ' Q ' + x2 + ' ' + my + ' ' + x2 + ' ' + (my + r) +
+            ' V ' + y2;
+        }
+
+        /* 01 -> 02 / 03 对称 T 型分叉（直线入箭头） */
+        const y1s = box['01'].b + 1;
+        const y2e = box['02'].t - 4;
+        const my12 = y1s + Math.max(5, Math.round((y2e - y1s) * 0.36));
+        const r12 = Math.max(1, Math.min(5, y2e - my12 - 6));
+        const p01Stem = 'M ' + box['01'].cx + ' ' + y1s + ' V ' + my12;
+        const p01To02 = 'M ' + box['01'].cx + ' ' + my12 + ' H ' + (box['02'].cx + r12) + ' Q ' + box['02'].cx + ' ' + my12 + ' ' + box['02'].cx + ' ' + (my12 + r12) + ' V ' + y2e;
+        const p01To03 = 'M ' + box['01'].cx + ' ' + my12 + ' H ' + (box['03'].cx - r12) + ' Q ' + box['03'].cx + ' ' + my12 + ' ' + box['03'].cx + ' ' + (my12 + r12) + ' V ' + y2e;
+
+        /* 02 / 03 -> 04 对称 T 型汇合（单根垂直直线入箭头，零重叠） */
+        const y23s = box['02'].b + 1;
+        const y4e = box['04'].t - 4;
+        const my24 = y23s + Math.max(6, Math.round((y4e - y23s) * 0.42));
+        const r24 = Math.max(1, Math.min(5, my24 - y23s - 1));
+        const p02Merge = 'M ' + box['02'].cx + ' ' + y23s + ' V ' + (my24 - r24) + ' Q ' + box['02'].cx + ' ' + my24 + ' ' + (box['02'].cx + r24) + ' ' + my24 + ' H ' + box['04'].cx;
+        const p03Merge = 'M ' + box['03'].cx + ' ' + y23s + ' V ' + (my24 - r24) + ' Q ' + box['03'].cx + ' ' + my24 + ' ' + (box['03'].cx - r24) + ' ' + my24 + ' H ' + box['04'].cx;
+        const pMergeTo04 = 'M ' + box['04'].cx + ' ' + my24 + ' V ' + y4e;
+
+        const maxRight = Math.max(box['03'].r, box['06'].r);
+        const fbX = Math.min(wr.width - 14, maxRight + 22);
+        const rFb = 8;
+        const fbPathV =
+          'M ' + (box['07'].r + 1) + ' ' + box['07'].cy +
+          ' H ' + (fbX - rFb) +
+          ' Q ' + fbX + ' ' + box['07'].cy + ' ' + fbX + ' ' + (box['07'].cy - rFb) +
+          ' V ' + (box['04'].cy + rFb) +
+          ' Q ' + fbX + ' ' + box['04'].cy + ' ' + (fbX - rFb) + ' ' + box['04'].cy +
+          ' H ' + (box['04'].r + 5);
+
+        fbPill.style.left = Math.round(fbX) + 'px';
+        fbPill.style.top = Math.round((box['04'].cy + box['07'].cy) / 2) + 'px';
+
+        svgEl.innerHTML = defs +
+          '<path d="' + p01Stem + '" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/>' +
+          '<path d="' + p01To02 + '" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#' + uid + '_g)"/>' +
+          '<path d="' + p01To03 + '" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" marker-end="url(#' + uid + '_g)"/>' +
+          '<path d="' + p02Merge + '" fill="none" stroke="#7058d7" stroke-width="1.6" stroke-linecap="round"/>' +
+          '<path d="' + p03Merge + '" fill="none" stroke="#7058d7" stroke-width="1.6" stroke-linecap="round"/>' +
+          '<path d="' + pMergeTo04 + '" fill="none" stroke="#7058d7" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>' +
+          '<path d="' + orthoV(box['04'].cx, box['04'].b + 1, box['06'].cx, box['06'].t - 4) + '" fill="none" stroke="#073a9f" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+          '<path d="M ' + (box['05'].r + 1) + ' ' + box['05'].cy + ' H ' + (box['06'].l - 4) + '" fill="none" stroke="#7058d7" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>' +
+          '<path d="' + orthoV(box['06'].cx, box['06'].b + 1, box['07'].cx, box['07'].t - 4) + '" fill="none" stroke="#073a9f" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+          '<path d="M ' + box['07'].cx + ' ' + (box['07'].b + 1) + ' V ' + (box['08'].t - 4) + '" fill="none" stroke="#073a9f" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+          '<path d="' + fbPathV + '" fill="none" stroke="#7058d7" stroke-width="1.5" stroke-dasharray="4 3.5" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>';
+        return;
+      }
+
+      fbPill.style.top = '';
+      const m12 = (box['01'].r + box['02'].l) / 2;
+      const m24 = (box['02'].r + box['04'].l) / 2;
+      const m46 = (box['04'].r + box['06'].l) / 2;
+      const fbY = Math.round(wr.height) - 14;
+      fbPill.style.left = Math.round((box['04'].cx + box['07'].cx) / 2) + 'px';
+
+      function orthoH(x1, y1, mx, x2, y2) {
+        const dy = y2 - y1;
+        if (Math.abs(dy) < 2) return 'M ' + x1 + ' ' + y1 + ' H ' + x2;
+        const r = Math.min(7, Math.abs(dy) / 2, Math.abs(mx - x1) - 1, Math.abs(x2 - mx) - 1);
+        const s = dy > 0 ? 1 : -1;
+        return 'M ' + x1 + ' ' + y1 +
+          ' H ' + (mx - r) +
+          ' Q ' + mx + ' ' + y1 + ' ' + mx + ' ' + (y1 + s * r) +
+          ' V ' + (y2 - s * r) +
+          ' Q ' + mx + ' ' + y2 + ' ' + (mx + r) + ' ' + y2 +
+          ' H ' + x2;
+      }
+
+      const rFb = 8;
+      const fbPath =
+        'M ' + box['07'].cx + ' ' + (box['07'].b + 1) +
+        ' V ' + (fbY - rFb) +
+        ' Q ' + box['07'].cx + ' ' + fbY + ' ' + (box['07'].cx - rFb) + ' ' + fbY +
+        ' H ' + (box['04'].cx + rFb) +
+        ' Q ' + box['04'].cx + ' ' + fbY + ' ' + box['04'].cx + ' ' + (fbY - rFb) +
+        ' V ' + (box['04'].b + 5);
+
+      svgEl.innerHTML = defs +
+        '<path d="' + orthoH(box['01'].r + 1, box['01'].cy, m12, box['02'].l - 4, box['02'].cy) + '" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_g)"/>' +
+        '<path d="' + orthoH(box['01'].r + 1, box['01'].cy, m12, box['03'].l - 4, box['03'].cy) + '" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" marker-end="url(#' + uid + '_g)"/>' +
+        '<path d="' + orthoH(box['02'].r + 1, box['02'].cy, m24, box['04'].l - 4, box['04'].cy) + '" fill="none" stroke="#7058d7" stroke-width="1.7" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>' +
+        '<path d="' + orthoH(box['03'].r + 1, box['03'].cy, m24, box['04'].l - 4, box['04'].cy) + '" fill="none" stroke="#7058d7" stroke-width="1.7" stroke-linecap="round"/>' +
+        '<path d="' + orthoH(box['04'].r + 1, box['04'].cy, m46, box['06'].l - 4, box['06'].cy) + '" fill="none" stroke="#073a9f" stroke-width="1.7" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+        '<path d="M ' + box['05'].cx + ' ' + (box['05'].b + 1) + ' V ' + (box['06'].t - 4) + '" fill="none" stroke="#7058d7" stroke-width="1.6" stroke-dasharray="4 3" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>' +
+        '<path d="M ' + (box['06'].r + 1) + ' ' + box['06'].cy + ' H ' + (box['07'].l - 4) + '" fill="none" stroke="#073a9f" stroke-width="1.7" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+        '<path d="M ' + (box['07'].r + 1) + ' ' + box['07'].cy + ' H ' + (box['08'].l - 4) + '" fill="none" stroke="#073a9f" stroke-width="1.7" stroke-linecap="round" marker-end="url(#' + uid + '_b)"/>' +
+        '<path d="' + fbPath + '" fill="none" stroke="#7058d7" stroke-width="1.6" stroke-dasharray="5 4" stroke-linecap="round" marker-end="url(#' + uid + '_p)"/>';
+    }
+
+    function buildRefCard() {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard';
+      card.innerHTML =
+        '<div class="cw-c2v-vframe">' +
+          '<span class="cw-c2v-vtag">输入视觉风格参考原片 · 【动态分享97 lankai___】</span>' +
+          '<video controls muted autoplay loop playsinline preload="metadata" poster="' + esc(resolveAsset(BASE + '/c2v_ref_video.webp')) + '" src="' + esc(resolveAsset(BASE + '/c2v_ref_video.mp4')) + '"></video>' +
+        '</div>';
+      const v = card.querySelector('video');
+      if (v) {
+        v.muted = true;
+        v.defaultMuted = true;
+        v.play().catch(function () {});
+      }
+      return card;
+    }
+
+    function buildFinalCard() {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard';
+      card.innerHTML =
+        '<div class="cw-c2v-vframe">' +
+          '<video controls muted autoplay loop playsinline preload="metadata" poster="' + esc(resolveAsset(BASE + '/c2v_final_100s.webp')) + '" src="' + esc(resolveAsset(BASE + '/c2v_final_100s.mp4')) + '"></video>' +
+        '</div>';
+      const v = card.querySelector('video');
+      if (v) {
+        v.muted = true;
+        v.defaultMuted = true;
+        v.play().catch(function () {});
+      }
+      return card;
+    }
+
+    function buildBreakdownCard() {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard cw-c2v-bdcard';
+
+      const scrollEl = document.createElement('div');
+      scrollEl.className = 'cw-c2v-bdscroll';
+      scrollEl.innerHTML = BREAKDOWN.map(function (it, i) {
+        return (
+          '<section class="cw-c2v-bdsec" data-bi="' + i + '">' +
+            '<div class="cw-c2v-bdbody">' +
+              '<div class="cw-c2v-bdmedia">' +
+                '<div class="cw-c2v-bdhead">' +
+                  '<span class="cw-c2v-bdtime">' + esc(it.title) + '</span>' +
+                  '<div class="cw-c2v-bdname">' + esc(it.name) + '</div>' +
+                '</div>' +
+                '<div class="cw-c2v-bdvid"><video controls muted loop playsinline preload="metadata" poster="' + esc(resolveAsset(it.poster)) + '" src="' + esc(resolveAsset(it.video)) + '"></video></div>' +
+                '<div class="cw-c2v-bdframes">' +
+                  it.frames.map(function (f, fi) {
+                    return (
+                      '<div role="button" tabindex="0" class="cw-c2v-bdframe" data-bi="' + i + '" data-fi="' + fi + '">' +
+                        '<img src="' + esc(resolveAsset(f.src)) + '" alt="' + esc(f.t) + '" loading="lazy">' +
+                        '<span class="cw-c2v-bdt cw-mono">' + esc(f.t) + '</span>' +
+                      '</div>'
+                    );
+                  }).join('') +
+                '</div>' +
+              '</div>' +
+              '<div class="cw-c2v-bdinfo">' +
+                '<div class="cw-c2v-bdkws">' +
+                  it.kws.map(function (k) { return '<div class="cw-c2v-bdkw"><b>' + esc(k[0]) + '</b><span>' + esc(k[1]) + '</span></div>'; }).join('') +
+                '</div>' +
+                '<div class="cw-c2v-bdapply"><strong>→ 复用于本片：</strong>' + esc(it.apply) + '</div>' +
+              '</div>' +
+            '</div>' +
+          '</section>'
+        );
+      }).join('');
+
+      card.appendChild(scrollEl);
+
+      const sections = Array.from(scrollEl.querySelectorAll('.cw-c2v-bdsec'));
+
+      /* 静音初始化 + 仅在进入滚动视口时播放，滚出即暂停，保持流畅零卡顿 */
+      sections.forEach(function (sec, idx) {
+        const v = sec.querySelector('video');
+        if (v) {
+          v.muted = true;
+          v.defaultMuted = true;
+          if (idx === bdIdx) v.play().catch(function () {});
+        }
+      });
+
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (ent) {
+            const v = ent.target.querySelector('video');
+            if (v) {
+              if (ent.isIntersecting && ent.intersectionRatio >= 0.35) {
+                v.muted = true;
+                v.play().catch(function () {});
+              } else {
+                try { v.pause(); } catch (_) {}
+              }
+            }
+          });
+        }, { root: scrollEl, threshold: [0, 0.25, 0.45, 0.7] });
+        sections.forEach(function (sec) { io.observe(sec); });
+      }
+
+      scrollEl.querySelectorAll('.cw-c2v-bdframe').forEach(function (el) {
+        el.addEventListener('click', function () {
+          const it = BREAKDOWN[Number(el.dataset.bi)];
+          if (openLightbox && it) {
+            openLightbox(it.frames.map(function (f) { return { kind: 'image', src: f.src, title: it.title + ' · ' + f.t }; }), Number(el.dataset.fi));
+          }
+        });
+      });
+
+      return card;
+    }
+
+    function buildAudioCard() {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard';
+      card.innerHTML =
+        '<div class="cw-c2v-stems">' +
+          STEMS.map(function (s, i) {
+            return (
+              '<button type="button" class="cw-c2v-stem' + (i === stemIdx ? ' is-active' : '') + '" data-si="' + i + '">' +
+                '<strong><span class="cw-c2v-sdot" style="background:' + s.color + '"></span>' + esc(s.name) + '</strong>' +
+                '<small class="cw-mono">' + esc(s.sub) + '</small>' +
+              '</button>'
+            );
+          }).join('') +
+        '</div>' +
+        '<div class="cw-c2v-schips"></div>' +
+        '<div role="button" tabindex="0" class="cw-c2v-amap">' +
+          '<img src="' + esc(resolveAsset(BASE + '/c2v_audio_map.png')) + '" alt="音频驱动映射总图">' +
+          '<span class="cw-c2v-zico">⤢</span>' +
+        '</div>';
+
+      const chipsEl = card.querySelector('.cw-c2v-schips');
+      function syncStem() {
+        const s = STEMS[stemIdx];
+        card.querySelectorAll('.cw-c2v-stem').forEach(function (btn, i) { btn.classList.toggle('is-active', i === stemIdx); });
+        chipsEl.innerHTML =
+          '<span class="cw-c2v-slbl" style="color:' + s.color + '">驱动效果 →</span>' +
+          s.chips.map(function (c) { return '<span class="cw-c2v-fxchip">' + esc(c) + '</span>'; }).join('');
+      }
+      card.querySelectorAll('.cw-c2v-stem').forEach(function (btn) {
+        btn.addEventListener('click', function () { stemIdx = Number(btn.dataset.si); syncStem(); });
+      });
+      card.querySelector('.cw-c2v-amap').addEventListener('click', function () {
+        if (openLightbox) {
+          openLightbox([{ kind: 'image', src: BASE + '/c2v_audio_map.png', title: '序章 v2 · 音频驱动映射（117.994 BPM）' }], 0);
+        }
+      });
+      syncStem();
+      return card;
+    }
+
+    function buildStoryboardCard() {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard';
+      card.innerHTML =
+        '<div class="cw-c2v-actbar">' +
+          '<div class="cw-pill-group">' +
+            ACTS.map(function (a, i) {
+              return '<button type="button" class="cw-pill-btn' + (i === actIdx ? ' is-active' : '') + '" data-ai="' + i + '">' + esc(a.label) + '</button>';
+            }).join('') +
+          '</div>' +
+          '<span class="cw-c2v-actmeta cw-mono"></span>' +
+        '</div>' +
+        '<div class="cw-c2v-sbscroll"><div class="cw-c2v-sbgrid"></div></div>';
+
+      const grid = card.querySelector('.cw-c2v-sbgrid');
+      const sbScroll = card.querySelector('.cw-c2v-sbscroll');
+      const meta = card.querySelector('.cw-c2v-actmeta');
+
+      function drawAct() {
+        const act = ACTS[actIdx];
+        card.querySelectorAll('.cw-pill-btn').forEach(function (btn, i) { btn.classList.toggle('is-active', i === actIdx); });
+        meta.textContent = act.time + ' · ' + act.shots.length + ' 镜';
+        grid.className = 'cw-c2v-sbgrid';
+        if (sbScroll) sbScroll.scrollTop = 0;
+        const lbList = act.shots.map(function (c) {
+          return { kind: 'image', src: BASE + '/storyboard/' + c.toLowerCase() + '.webp', title: act.label + ' · ' + c };
+        });
+        grid.innerHTML = act.shots.map(function (c, idx) {
+          return (
+            '<div role="button" tabindex="0" class="cw-c2v-sbcard" data-idx="' + idx + '">' +
+              '<img src="' + esc(resolveAsset(BASE + '/storyboard/' + c.toLowerCase() + '.webp')) + '" alt="分镜 ' + c + '">' +
+              '<span class="cw-c2v-zico">⤢</span>' +
+            '</div>'
+          );
+        }).join('');
+        grid.querySelectorAll('.cw-c2v-sbcard').forEach(function (el) {
+          el.addEventListener('click', function () {
+            if (openLightbox) openLightbox(lbList, Number(el.dataset.idx));
+          });
+        });
+      }
+
+      card.querySelectorAll('.cw-pill-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { actIdx = Number(btn.dataset.ai); drawAct(); });
+      });
+      drawAct();
+      return card;
+    }
+
+    function buildToolsCard(focusIndices) {
+      const card = document.createElement('div');
+      card.className = 'cw-card cw-c2v-evcard';
+      const focusSet = new Set(focusIndices || [0, 1, 2, 3]);
+      card.innerHTML =
+        '<div class="cw-c2v-tools">' +
+          TOOLS.map(function (t, i) {
+            return (
+              '<div class="cw-c2v-toolcol' + (focusSet.has(i) ? ' is-focus' : '') + '">' +
+                '<div class="cw-c2v-thead"><strong>' + esc(t.name) + '</strong></div>' +
+                '<div class="cw-c2v-tillus">' + t.svg + '</div>' +
+                '<div class="cw-c2v-tpill">' + esc(t.tool) + '</div>' +
+                '<div class="cw-c2v-tio">' +
+                  '<div class="cw-c2v-tiorow"><span class="is-in">输入</span><span>' + esc(t.inTxt) + '</span></div>' +
+                  '<div class="cw-c2v-tiorow"><span class="is-out">产出</span><span>' + esc(t.outTxt) + '</span></div>' +
+                '</div>' +
+              '</div>'
+            );
+          }).join('') +
+        '</div>' +
+        '<div class="cw-c2v-mechs">' +
+          '<div class="cw-c2v-mech"><div class="cw-c2v-mico"><svg width="38" height="26" viewBox="0 0 46 32" fill="none"><path d="M4 16v-5m4 5v-9m4 9v-12m4 12v-6m4 6v-10M4 16v5m4-5v9m4-9v12m4-12v6m4-6v10" stroke="#7058d7" stroke-width="2" stroke-linecap="round"/><path d="M24 16h5m0 0l-2.5-2.5M29 16l-2.5 2.5" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round"/><circle cx="37" cy="16" r="6.5" stroke="#073a9f" stroke-width="1.8"/><path d="M37 16l4-3" stroke="#d97706" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><strong>节奏驱动</strong><span>音乐拍点直驱镜头运动</span></div></div>' +
+          '<div class="cw-c2v-mech"><div class="cw-c2v-mico"><svg width="38" height="26" viewBox="0 0 46 32" fill="none"><rect x="4" y="6" width="14" height="18" rx="3" stroke="#94a3b8" stroke-width="1.4"/><rect x="8" y="8" width="14" height="18" rx="3" fill="#ffffff" stroke="#7058d7" stroke-width="1.4"/><rect x="12" y="10" width="14" height="18" rx="3" fill="#eef2ff" stroke="#073a9f" stroke-width="1.6"/><circle cx="36" cy="17" r="7" fill="#ede9fe" stroke="#7058d7" stroke-width="1.6"/><path d="M36 17l5-4M36 17l6 1" stroke="#073a9f" stroke-width="1.6" stroke-linecap="round"/></svg></div><div><strong>快门累积</strong><span>多子帧合成，不跨硬切</span></div></div>' +
+          '<div class="cw-c2v-mech"><div class="cw-c2v-mico"><svg width="38" height="26" viewBox="0 0 46 32" fill="none"><rect x="4" y="8" width="7" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1"/><rect x="14" y="8" width="7" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1"/><rect x="24" y="6" width="8" height="20" rx="2" fill="#eef2ff" stroke="#ec4899" stroke-width="1.8"/><rect x="35" y="8" width="7" height="16" rx="2" fill="#f1f5f9" stroke="#cbd5e1"/></svg></div><div><strong>局部重渲染</strong><span>只重算修改镜头，保留旧帧</span></div></div>' +
+        '</div>';
+      return card;
+    }
+
+    function selectNode(nid) {
+      activeId = nid;
+      const n = TOPO_NODES.find(function (x) { return x.id === nid; }) || TOPO_NODES[1];
+      topoCard.querySelectorAll('.cw-c2v-node').forEach(function (el) {
+        el.classList.toggle('is-active', el.dataset.nid === n.id);
+      });
+
+      specEl.innerHTML =
+        '<div class="cw-c2v-svis">' +
+          '<span class="cw-c2v-sbadge cw-mono">' + esc(n.name) + '</span>' +
+        '</div>' +
+        '<div class="cw-c2v-scols">' +
+          '<div class="cw-c2v-sitem"><span class="cw-c2v-sl cw-mono">输入</span><span class="cw-c2v-sv">' + esc(n.input) + '</span></div>' +
+          '<span class="cw-c2v-sarr">→</span>' +
+          '<div class="cw-c2v-sitem"><span class="cw-c2v-sl cw-mono">核心动作</span><span class="cw-c2v-sv">' + esc(n.action) + '</span></div>' +
+          '<span class="cw-c2v-sarr">→</span>' +
+          '<div class="cw-c2v-sitem"><span class="cw-c2v-sl cw-mono">产出</span><span class="cw-c2v-sv is-out">' + esc(n.output) + '</span></div>' +
+        '</div>';
+
+      evHost.querySelectorAll('video').forEach(function (v) { try { v.pause(); } catch (_) {} });
+      evHost.innerHTML = '';
+      if (n.evidence === 'ref') evHost.appendChild(buildRefCard());
+      else if (n.evidence === 'bd') evHost.appendChild(buildBreakdownCard());
+      else if (n.evidence === 'audio') evHost.appendChild(buildAudioCard());
+      else if (n.evidence === 'sb') evHost.appendChild(buildStoryboardCard());
+      else if (n.evidence === 'tools') evHost.appendChild(buildToolsCard(n.focusTools));
+      else if (n.evidence === 'final') evHost.appendChild(buildFinalCard());
+    }
+
+    topoCard.querySelectorAll('.cw-c2v-node').forEach(function (btn) {
+      btn.addEventListener('click', function () { selectNode(btn.dataset.nid); });
+    });
+
+    requestAnimationFrame(drawWires);
+    if (typeof ResizeObserver !== 'undefined') {
+      const c2vRo = new ResizeObserver(drawWires);
+      c2vRo.observe(wrap);
+      c2vRo.observe(svgWrap);
+    }
+    selectNode(activeId);
+    return wrap;
+  }
+
+
+window.addEventListener('keydown',function(e){
+      if (state.lightbox) {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          closeLightbox();
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          stepLightbox(-1);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          stepLightbox(1);
+        }
+        return;
+      }
+},true);
+const frame = document.getElementById('frame'), main = frame.querySelector('main');
+function fit() {
+ const w=frame.clientWidth || 1280;
+ const z=Math.min(1,w/1280);
+ window.__CRT_ZOOM__=z;
+ window.__CRT_VIRTUAL_WIDTH__=1440;
+ window.__CRT_VIRTUAL_HEIGHT__=862;
+ main.style.transform='translate('+Math.max(0,(w-1280*z)/2)+'px,'+(10*z)+'px) scale('+z+')';
+ frame.style.height=Math.ceil((main.offsetHeight+20)*z)+'px';
+}
+fit();
+document.querySelector('.cw-sdeck-stage').appendChild(renderC2VPipelineStage({type:'c2v-pipeline-stage',defaultNode:'02',basePath:'crt-os/assets/c2v_pipeline'},openLightbox));
+if(window.ResizeObserver) {const ro=new ResizeObserver(fit); ro.observe(frame);ro.observe(main);}
+window.addEventListener('resize',fit);
+})();
+</script>
+</body></html>
